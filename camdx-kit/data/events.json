@@ -1,0 +1,68 @@
+[
+  {
+    "id": "EVT-01",
+    "name": "Kampot Riverside Weekend Night Market",
+    "start": "2026-12-18",
+    "end": "2026-12-20",
+    "time": "17:00–22:00",
+    "place": "Kampot Riverside Promenade",
+    "lat": 10.615,
+    "lng": 104.179,
+    "category": "food",
+    "free": true,
+    "organiser": "Provincial Department of Tourism (mock)"
+  },
+  {
+    "id": "EVT-02",
+    "name": "Pepper Harvest Open Farm Day",
+    "start": "2026-12-19",
+    "end": "2026-12-19",
+    "time": "07:00–11:00",
+    "place": "Kon Sat pepper farms",
+    "lat": 10.556,
+    "lng": 104.39,
+    "category": "culture",
+    "free": false,
+    "price_usd": 5,
+    "organiser": "Provincial Department of Tourism (mock)"
+  },
+  {
+    "id": "EVT-03",
+    "name": "Bokor Sunrise Clean-Up Hike",
+    "start": "2026-12-20",
+    "end": "2026-12-20",
+    "time": "05:30–09:00",
+    "place": "Bokor National Park",
+    "lat": 10.627,
+    "lng": 104.028,
+    "category": "nature",
+    "free": true,
+    "organiser": "Provincial Department of Tourism (mock)"
+  },
+  {
+    "id": "EVT-04",
+    "name": "Kampot Year-End Riverside Concert",
+    "start": "2026-12-31",
+    "end": "2026-12-31",
+    "time": "18:00–00:30",
+    "place": "Kampot Riverside Promenade",
+    "lat": 10.615,
+    "lng": 104.179,
+    "category": "nightlife",
+    "free": true,
+    "organiser": "Provincial Department of Tourism (mock)"
+  },
+  {
+    "id": "EVT-05",
+    "name": "Salt Season Opening Day",
+    "start": "2027-01-16",
+    "end": "2027-01-16",
+    "time": "15:00–18:00",
+    "place": "Kampot Salt Fields",
+    "lat": 10.585,
+    "lng": 104.225,
+    "category": "culture",
+    "free": true,
+    "organiser": "Provincial Department of Tourism (mock)"
+  }
+]

@@ -1,0 +1,23 @@
+[
+  {
+    "source": "TikTok",
+    "name": "Secret Riverside Glamping KH",
+    "category": "accommodation",
+    "claimed_price_usd": 25,
+    "note": "Viral video, no licence on record."
+  },
+  {
+    "source": "Google Maps",
+    "name": "Bokor Night Jeep Adventure",
+    "category": "tour_operator",
+    "claimed_price_usd": 35,
+    "note": "Many reviews, no licence on record."
+  },
+  {
+    "source": "Facebook",
+    "name": "Kampot Cheap Rooms 5$",
+    "category": "guesthouse",
+    "claimed_price_usd": 5,
+    "note": "Facebook page only, no licence on record."
+  }
+]

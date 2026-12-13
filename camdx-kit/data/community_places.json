@@ -1,0 +1,186 @@
+[
+  {
+    "id": "CP-01",
+    "name": "Swimming spot above Teuk Chhou",
+    "kind": "nature",
+    "area": "Teuk Chhou",
+    "lat": 10.6745,
+    "lng": 104.1262,
+    "price_usd": 0,
+    "gem": true,
+    "added_by": "traveller",
+    "photo": null,
+    "description": "Quiet rocks and clear water 10 minutes upstream from the rapids. Go before 10:00.",
+    "vibes": [
+      "nature",
+      "chill"
+    ],
+    "reviews": [
+      {
+        "stars": 5,
+        "text": "Real and beautiful, no crowds.",
+        "real": true,
+        "at": "2026-11-20"
+      },
+      {
+        "stars": 4,
+        "text": "Slippery rocks, wear sandals.",
+        "real": true,
+        "at": "2026-11-20"
+      },
+      {
+        "stars": 5,
+        "text": "Best morning of our trip.",
+        "real": true,
+        "at": "2026-11-20"
+      }
+    ]
+  },
+  {
+    "id": "CP-02",
+    "name": "Grandma Sokha's num banh chok stall",
+    "kind": "food",
+    "area": "Kampot City",
+    "lat": 10.6109,
+    "lng": 104.1811,
+    "price_usd": 1.5,
+    "gem": true,
+    "added_by": "traveller",
+    "photo": null,
+    "description": "Khmer rice noodles with green fish curry, 06:00–10:00 near the old market.",
+    "vibes": [
+      "food",
+      "culture"
+    ],
+    "reviews": [
+      {
+        "stars": 5,
+        "text": "Cheap and very tasty.",
+        "real": true,
+        "at": "2026-11-20"
+      },
+      {
+        "stars": 5,
+        "text": "Exactly as described.",
+        "real": true,
+        "at": "2026-11-20"
+      },
+      {
+        "stars": 4,
+        "text": "Sold out by 9am!",
+        "real": true,
+        "at": "2026-11-20"
+      }
+    ]
+  },
+  {
+    "id": "CP-03",
+    "name": "Rooftop sunset corner, old town",
+    "kind": "chill",
+    "area": "Kampot City",
+    "lat": 10.6136,
+    "lng": 104.1799,
+    "price_usd": 2,
+    "gem": true,
+    "added_by": "traveller",
+    "photo": null,
+    "description": "Small rooftop café with a river view. Buy one drink and stay for sunset.",
+    "vibes": [
+      "chill",
+      "nightlife"
+    ],
+    "reviews": [
+      {
+        "stars": 4,
+        "text": "Lovely view, slow service.",
+        "real": true,
+        "at": "2026-11-20"
+      },
+      {
+        "stars": 5,
+        "text": "Real, friendly owner.",
+        "real": true,
+        "at": "2026-11-20"
+      }
+    ]
+  },
+  {
+    "id": "CP-04",
+    "name": "Seahorse statue",
+    "kind": "culture",
+    "area": "Location to confirm",
+    "lat": null,
+    "lng": null,
+    "price_usd": 0,
+    "gem": false,
+    "added_by": "traveller",
+    "photo": "/places/seahorse.jpg",
+    "description": "Giant pink seahorse fountain on a pier over the water. Great photo stop.",
+    "vibes": [
+      "culture"
+    ],
+    "reviews": [
+      {
+        "stars": 5,
+        "text": "Fun photo spot.",
+        "real": true,
+        "at": "2026-11-20"
+      }
+    ]
+  },
+  {
+    "id": "CP-05",
+    "name": "Giant hands statue",
+    "kind": "culture",
+    "area": "Location to confirm",
+    "lat": null,
+    "lng": null,
+    "price_usd": 0,
+    "gem": false,
+    "added_by": "traveller",
+    "photo": "/places/giant-hands.jpg",
+    "description": "Huge white hands on the sand; busy at sunset with food stalls nearby.",
+    "vibes": [
+      "culture",
+      "chill"
+    ],
+    "reviews": [
+      {
+        "stars": 4,
+        "text": "Crowded on weekends but nice.",
+        "real": true,
+        "at": "2026-11-20"
+      }
+    ]
+  },
+  {
+    "id": "CP-06",
+    "name": "Night mangrove kayak (unlicensed)",
+    "kind": "tour",
+    "area": "Kampot City",
+    "lat": 10.6012,
+    "lng": 104.1905,
+    "price_usd": 15,
+    "gem": false,
+    "added_by": "business",
+    "photo": null,
+    "description": "Business-submitted listing. No MoT licence on record yet.",
+    "vibes": [
+      "adventure"
+    ],
+    "reviews": [
+      {
+        "stars": 3,
+        "text": "Fun but no life jackets offered.",
+        "real": true,
+        "at": "2026-11-20"
+      },
+      {
+        "stars": 1,
+        "text": "Took payment then cancelled.",
+        "real": false,
+        "at": "2026-11-20"
+      }
+    ]
+  }
+]

@@ -1,0 +1,823 @@
+[
+  {
+    "licence_no": "MOT-KPT-HTL-2025-0012",
+    "name": "Durian Circle Boutique Hotel",
+    "category": "hotel",
+    "province": "KAMPOT",
+    "status": "ACTIVE",
+    "issued_on": "2025-04-15",
+    "expires_on": "2028-04-14",
+    "district": "Kampot City",
+    "lat": 10.6121,
+    "lng": 104.1826,
+    "price_usd": 38,
+    "price_unit": "night",
+    "vibes": [
+      "chill",
+      "culture"
+    ],
+    "languages": [
+      "km",
+      "en"
+    ],
+    "phone": "+855 12 000 112",
+    "description": "Small hotel steps from the riverside and old market."
+  },
+  {
+    "licence_no": "MOT-KPT-HTL-2025-0018",
+    "name": "Preaek Kampong Bay Riverside Hotel",
+    "category": "hotel",
+    "province": "KAMPOT",
+    "status": "ACTIVE",
+    "issued_on": "2025-01-15",
+    "expires_on": "2028-01-14",
+    "district": "Kampot City",
+    "lat": 10.6158,
+    "lng": 104.1789,
+    "price_usd": 55,
+    "price_unit": "night",
+    "vibes": [
+      "chill",
+      "food"
+    ],
+    "languages": [
+      "km",
+      "en"
+    ],
+    "phone": "+855 12 000 118",
+    "description": "River-view rooms, sunset deck, walking distance to night food."
+  },
+  {
+    "licence_no": "MOT-KPT-HTL-2025-0023",
+    "name": "Bokor Gate Mountain View Hotel",
+    "category": "hotel",
+    "province": "KAMPOT",
+    "status": "ACTIVE",
+    "issued_on": "2025-06-15",
+    "expires_on": "2028-06-14",
+    "district": "Teuk Chhou",
+    "lat": 10.6302,
+    "lng": 104.1391,
+    "price_usd": 72,
+    "price_unit": "night",
+    "vibes": [
+      "nature",
+      "chill"
+    ],
+    "languages": [
+      "km",
+      "en"
+    ],
+    "phone": "+855 12 000 123",
+    "description": "Quiet hotel on the road to Bokor with mountain views."
+  },
+  {
+    "licence_no": "MOT-KPT-GH-2025-0031",
+    "name": "Green Pepper Riverside Guesthouse",
+    "category": "guesthouse",
+    "province": "KAMPOT",
+    "status": "ACTIVE",
+    "issued_on": "2025-05-15",
+    "expires_on": "2028-05-14",
+    "district": "Kampot City",
+    "lat": 10.6189,
+    "lng": 104.1772,
+    "price_usd": 14,
+    "price_unit": "night",
+    "vibes": [
+      "chill",
+      "nightlife"
+    ],
+    "languages": [
+      "km",
+      "en"
+    ],
+    "phone": "+855 12 000 131",
+    "description": "Budget riverside guesthouse popular with students."
+  },
+  {
+    "licence_no": "MOT-KPT-GH-2025-0034",
+    "name": "Old Bridge Backpacker House",
+    "category": "guesthouse",
+    "province": "KAMPOT",
+    "status": "ACTIVE",
+    "issued_on": "2025-08-15",
+    "expires_on": "2028-08-14",
+    "district": "Kampot City",
+    "lat": 10.6149,
+    "lng": 104.1806,
+    "price_usd": 8,
+    "price_unit": "night (dorm)",
+    "vibes": [
+      "nightlife",
+      "adventure"
+    ],
+    "languages": [
+      "km",
+      "en"
+    ],
+    "phone": "+855 12 000 134",
+    "description": "Dorms and private rooms, kayak hire at the door."
+  },
+  {
+    "licence_no": "MOT-KPT-GH-2025-0039",
+    "name": "Salt Field Family Guesthouse",
+    "category": "guesthouse",
+    "province": "KAMPOT",
+    "status": "ACTIVE",
+    "issued_on": "2025-04-15",
+    "expires_on": "2028-04-14",
+    "district": "Kampot (rural)",
+    "lat": 10.5874,
+    "lng": 104.2214,
+    "price_usd": 18,
+    "price_unit": "night",
+    "vibes": [
+      "culture",
+      "nature"
+    ],
+    "languages": [
+      "km",
+      "en"
+    ],
+    "phone": "+855 12 000 139",
+    "description": "Family-run rooms next to the salt fields."
+  },
+  {
+    "licence_no": "MOT-KPT-HS-2025-0042",
+    "name": "Teuk Chhou Village Homestay",
+    "category": "homestay",
+    "province": "KAMPOT",
+    "status": "ACTIVE",
+    "issued_on": "2025-07-15",
+    "expires_on": "2028-07-14",
+    "district": "Teuk Chhou",
+    "lat": 10.6688,
+    "lng": 104.1296,
+    "price_usd": 12,
+    "price_unit": "night",
+    "vibes": [
+      "culture",
+      "nature"
+    ],
+    "languages": [
+      "km",
+      "en"
+    ],
+    "phone": "+855 12 000 142",
+    "description": "Stay with a local family, home-cooked Khmer dinner included."
+  },
+  {
+    "licence_no": "MOT-KPT-HS-2025-0045",
+    "name": "Kon Sat Pepper Farm Stay",
+    "category": "homestay",
+    "province": "KAMPOT",
+    "status": "ACTIVE",
+    "issued_on": "2025-01-15",
+    "expires_on": "2028-01-14",
+    "district": "Kampong Trach",
+    "lat": 10.5562,
+    "lng": 104.3907,
+    "price_usd": 20,
+    "price_unit": "night",
+    "vibes": [
+      "food",
+      "nature"
+    ],
+    "languages": [
+      "km",
+      "en"
+    ],
+    "phone": "+855 12 000 145",
+    "description": "Farm stay among pepper vines, harvest walk in the morning."
+  },
+  {
+    "licence_no": "MOT-KPT-RS-2025-0051",
+    "name": "River Bend Eco Bungalows",
+    "category": "resort",
+    "province": "KAMPOT",
+    "status": "ACTIVE",
+    "issued_on": "2025-07-15",
+    "expires_on": "2028-07-14",
+    "district": "Teuk Chhou",
+    "lat": 10.6511,
+    "lng": 104.1617,
+    "price_usd": 45,
+    "price_unit": "night",
+    "vibes": [
+      "nature",
+      "chill"
+    ],
+    "languages": [
+      "km",
+      "en"
+    ],
+    "phone": "+855 12 000 151",
+    "description": "Wooden bungalows on the river, solar-powered."
+  },
+  {
+    "licence_no": "MOT-KPT-RS-2025-0055",
+    "name": "Kampot Jungle Treehouse Resort",
+    "category": "resort",
+    "province": "KAMPOT",
+    "status": "ACTIVE",
+    "issued_on": "2025-02-15",
+    "expires_on": "2028-02-14",
+    "district": "Teuk Chhou",
+    "lat": 10.6602,
+    "lng": 104.1498,
+    "price_usd": 65,
+    "price_unit": "night",
+    "vibes": [
+      "nature",
+      "adventure"
+    ],
+    "languages": [
+      "km",
+      "en"
+    ],
+    "phone": "+855 12 000 155",
+    "description": "Treehouse rooms, river swimming platform."
+  },
+  {
+    "licence_no": "MOT-KPT-TG-2025-0061",
+    "name": "Guide: Sok Dara",
+    "category": "tour_guide",
+    "province": "KAMPOT",
+    "status": "ACTIVE",
+    "issued_on": "2025-08-15",
+    "expires_on": "2028-08-14",
+    "district": "Kampot City",
+    "lat": 10.6104,
+    "lng": 104.1815,
+    "price_usd": 30,
+    "price_unit": "day",
+    "vibes": [
+      "nature",
+      "adventure"
+    ],
+    "languages": [
+      "km",
+      "en"
+    ],
+    "phone": "+855 12 000 161",
+    "description": "Bokor National Park trekking guide."
+  },
+  {
+    "licence_no": "MOT-KPT-TG-2025-0064",
+    "name": "Guide: Chea Sreymom",
+    "category": "tour_guide",
+    "province": "KAMPOT",
+    "status": "ACTIVE",
+    "issued_on": "2025-02-15",
+    "expires_on": "2028-02-14",
+    "district": "Kampot City",
+    "lat": 10.6104,
+    "lng": 104.1815,
+    "price_usd": 25,
+    "price_unit": "day",
+    "vibes": [
+      "culture",
+      "food"
+    ],
+    "languages": [
+      "km",
+      "en",
+      "fr"
+    ],
+    "phone": "+855 12 000 164",
+    "description": "Pepper farms, salt fields and local food tours."
+  },
+  {
+    "licence_no": "MOT-KPT-TG-2025-0067",
+    "name": "Guide: Lim Vannak",
+    "category": "tour_guide",
+    "province": "KAMPOT",
+    "status": "ACTIVE",
+    "issued_on": "2025-05-15",
+    "expires_on": "2028-05-14",
+    "district": "Kampot City",
+    "lat": 10.6104,
+    "lng": 104.1815,
+    "price_usd": 28,
+    "price_unit": "day",
+    "vibes": [
+      "culture"
+    ],
+    "languages": [
+      "km",
+      "en",
+      "zh"
+    ],
+    "phone": "+855 12 000 167",
+    "description": "Cave temples and Kampot heritage history."
+  },
+  {
+    "licence_no": "MOT-KPT-TG-2025-0069",
+    "name": "Guide: Phan Sokunthea",
+    "category": "tour_guide",
+    "province": "KAMPOT",
+    "status": "ACTIVE",
+    "issued_on": "2025-07-15",
+    "expires_on": "2028-07-14",
+    "district": "Kampot City",
+    "lat": 10.6104,
+    "lng": 104.1815,
+    "price_usd": 25,
+    "price_unit": "day",
+    "vibes": [
+      "adventure",
+      "nature"
+    ],
+    "languages": [
+      "km",
+      "en"
+    ],
+    "phone": "+855 12 000 169",
+    "description": "Kayaking, river and firefly evening trips."
+  },
+  {
+    "licence_no": "MOT-KPT-TO-2025-0071",
+    "name": "Kampot River Tours Co.",
+    "category": "tour_operator",
+    "province": "KAMPOT",
+    "status": "ACTIVE",
+    "issued_on": "2025-09-15",
+    "expires_on": "2028-09-14",
+    "district": "Kampot City",
+    "lat": 10.6147,
+    "lng": 104.1799,
+    "price_usd": 15,
+    "price_unit": "person",
+    "vibes": [
+      "chill",
+      "nature"
+    ],
+    "languages": [
+      "km",
+      "en"
+    ],
+    "phone": "+855 12 000 171",
+    "description": "Sunset and firefly boat cruises."
+  },
+  {
+    "licence_no": "MOT-KPT-TO-2025-0074",
+    "name": "Bokor Explorer Travel",
+    "category": "tour_operator",
+    "province": "KAMPOT",
+    "status": "ACTIVE",
+    "issued_on": "2025-03-15",
+    "expires_on": "2028-03-14",
+    "district": "Kampot City",
+    "lat": 10.6118,
+    "lng": 104.1833,
+    "price_usd": 22,
+    "price_unit": "person",
+    "vibes": [
+      "nature",
+      "adventure"
+    ],
+    "languages": [
+      "km",
+      "en"
+    ],
+    "phone": "+855 12 000 174",
+    "description": "Day trips up Bokor Mountain by minivan or motorbike convoy."
+  },
+  {
+    "licence_no": "MOT-KPT-TO-2025-0077",
+    "name": "Southern Coast Paddle Club",
+    "category": "tour_operator",
+    "province": "KAMPOT",
+    "status": "ACTIVE",
+    "issued_on": "2025-06-15",
+    "expires_on": "2028-06-14",
+    "district": "Kampot City",
+    "lat": 10.6201,
+    "lng": 104.1764,
+    "price_usd": 12,
+    "price_unit": "person",
+    "vibes": [
+      "adventure"
+    ],
+    "languages": [
+      "km",
+      "en"
+    ],
+    "phone": "+855 12 000 177",
+    "description": "Kayak and stand-up paddle rentals with safety briefing."
+  },
+  {
+    "licence_no": "MOT-KPT-TR-2025-0081",
+    "name": "Capital–Kampot Express Van",
+    "category": "transport",
+    "province": "KAMPOT",
+    "status": "ACTIVE",
+    "issued_on": "2025-01-15",
+    "expires_on": "2028-01-14",
+    "district": "Kampot City",
+    "lat": 10.6097,
+    "lng": 104.1841,
+    "price_usd": 10,
+    "price_unit": "person (Phnom Penh → Kampot)",
+    "vibes": [],
+    "languages": [
+      "km",
+      "en"
+    ],
+    "phone": "+855 12 000 181",
+    "description": "Daily licensed minivans from Phnom Penh, 3–4 hours.",
+    "route": {
+      "from": "Phnom Penh",
+      "mode": "van",
+      "departures": [
+        "07:30",
+        "10:00",
+        "14:00"
+      ],
+      "duration_h": 3.5,
+      "per": "person",
+      "capacity": 1,
+      "pickup": "Phnom Penh Central Market office"
+    }
+  },
+  {
+    "licence_no": "MOT-KPT-TR-2025-0087",
+    "name": "Southern Star Bus",
+    "category": "transport",
+    "province": "KAMPOT",
+    "status": "ACTIVE",
+    "issued_on": "2025-07-15",
+    "expires_on": "2028-07-14",
+    "district": "Kampot City",
+    "lat": 10.6092,
+    "lng": 104.185,
+    "price_usd": 8,
+    "price_unit": "person (Phnom Penh → Kampot)",
+    "vibes": [],
+    "languages": [
+      "km",
+      "en"
+    ],
+    "phone": "+855 12 000 187",
+    "description": "Air-conditioned coach with toilet and Wi-Fi, 4 hours.",
+    "route": {
+      "from": "Phnom Penh",
+      "mode": "bus",
+      "departures": [
+        "07:00",
+        "09:30",
+        "13:00",
+        "16:00"
+      ],
+      "duration_h": 4,
+      "per": "person",
+      "capacity": 1,
+      "pickup": "Phnom Penh Olympic Stadium stop"
+    }
+  },
+  {
+    "licence_no": "MOT-KPT-TR-2025-0088",
+    "name": "Kampot Private Taxi Co.",
+    "category": "transport",
+    "province": "KAMPOT",
+    "status": "ACTIVE",
+    "issued_on": "2025-08-15",
+    "expires_on": "2028-08-14",
+    "district": "Kampot City",
+    "lat": 10.6101,
+    "lng": 104.1836,
+    "price_usd": 50,
+    "price_unit": "car, up to 4 people (Phnom Penh → Kampot)",
+    "vibes": [],
+    "languages": [
+      "km",
+      "en"
+    ],
+    "phone": "+855 12 000 188",
+    "description": "Door-to-door licensed taxi, about 2 h 45.",
+    "route": {
+      "from": "Phnom Penh",
+      "mode": "taxi",
+      "departures": [
+        "any time"
+      ],
+      "duration_h": 2.75,
+      "per": "vehicle",
+      "capacity": 4,
+      "pickup": "Your address in Phnom Penh"
+    }
+  },
+  {
+    "licence_no": "MOT-KPT-TR-2025-0089",
+    "name": "Mekong Group Van Hire",
+    "category": "transport",
+    "province": "KAMPOT",
+    "status": "ACTIVE",
+    "issued_on": "2025-09-15",
+    "expires_on": "2028-09-14",
+    "district": "Kampot City",
+    "lat": 10.6115,
+    "lng": 104.1846,
+    "price_usd": 95,
+    "price_unit": "van, up to 12 people (Phnom Penh → Kampot)",
+    "vibes": [],
+    "languages": [
+      "km",
+      "en"
+    ],
+    "phone": "+855 12 000 189",
+    "description": "Private 15-seat van with driver for groups.",
+    "route": {
+      "from": "Phnom Penh",
+      "mode": "group van",
+      "departures": [
+        "any time"
+      ],
+      "duration_h": 3,
+      "per": "vehicle",
+      "capacity": 12,
+      "pickup": "Your address in Phnom Penh"
+    }
+  },
+  {
+    "licence_no": "MOT-KPT-TR-2025-0084",
+    "name": "Kampot Tuk-Tuk Cooperative",
+    "category": "transport",
+    "province": "KAMPOT",
+    "status": "ACTIVE",
+    "issued_on": "2025-04-15",
+    "expires_on": "2028-04-14",
+    "district": "Kampot City",
+    "lat": 10.611,
+    "lng": 104.182,
+    "price_usd": 12,
+    "price_unit": "half day",
+    "vibes": [],
+    "languages": [
+      "km",
+      "en"
+    ],
+    "phone": "+855 12 000 184",
+    "description": "Registered drivers, fixed half-day and full-day prices."
+  },
+  {
+    "licence_no": "MOT-KPT-TR-2025-0085",
+    "name": "Kampot Bike Hire",
+    "category": "transport",
+    "province": "KAMPOT",
+    "status": "ACTIVE",
+    "issued_on": "2025-05-15",
+    "expires_on": "2028-05-14",
+    "district": "Kampot City",
+    "lat": 10.6125,
+    "lng": 104.1809,
+    "price_usd": 2,
+    "price_unit": "day",
+    "vibes": [
+      "nature",
+      "chill"
+    ],
+    "languages": [
+      "km",
+      "en"
+    ],
+    "phone": "+855 12 000 185",
+    "description": "City bicycles with locks and helmets."
+  },
+  {
+    "licence_no": "MOT-KPT-TR-2025-0086",
+    "name": "Coastline Scooter Rental",
+    "category": "transport",
+    "province": "KAMPOT",
+    "status": "ACTIVE",
+    "issued_on": "2025-06-15",
+    "expires_on": "2028-06-14",
+    "district": "Kampot City",
+    "lat": 10.6131,
+    "lng": 104.1812,
+    "price_usd": 7,
+    "price_unit": "day",
+    "vibes": [
+      "adventure"
+    ],
+    "languages": [
+      "km",
+      "en"
+    ],
+    "phone": "+855 12 000 186",
+    "description": "Scooter rental with helmets included."
+  },
+  {
+    "licence_no": "MOT-KPT-RT-2025-0091",
+    "name": "Riverside Pepper Crab Kitchen",
+    "category": "restaurant",
+    "province": "KAMPOT",
+    "status": "ACTIVE",
+    "issued_on": "2025-02-15",
+    "expires_on": "2028-02-14",
+    "district": "Kampot City",
+    "lat": 10.6142,
+    "lng": 104.1794,
+    "price_usd": 9,
+    "price_unit": "person",
+    "vibes": [
+      "food"
+    ],
+    "languages": [
+      "km",
+      "en"
+    ],
+    "phone": "+855 12 000 191",
+    "description": "Kampot pepper crab and seafood."
+  },
+  {
+    "licence_no": "MOT-KPT-RT-2025-0093",
+    "name": "Old Market Noodle House",
+    "category": "restaurant",
+    "province": "KAMPOT",
+    "status": "ACTIVE",
+    "issued_on": "2025-04-15",
+    "expires_on": "2028-04-14",
+    "district": "Kampot City",
+    "lat": 10.6106,
+    "lng": 104.1803,
+    "price_usd": 3,
+    "price_unit": "person",
+    "vibes": [
+      "food",
+      "culture"
+    ],
+    "languages": [
+      "km",
+      "en"
+    ],
+    "phone": "+855 12 000 193",
+    "description": "Kuy teav and Khmer breakfasts."
+  },
+  {
+    "licence_no": "MOT-KPT-RT-2025-0095",
+    "name": "Salt & Pepper Khmer Table",
+    "category": "restaurant",
+    "province": "KAMPOT",
+    "status": "ACTIVE",
+    "issued_on": "2025-06-15",
+    "expires_on": "2028-06-14",
+    "district": "Kampot City",
+    "lat": 10.6128,
+    "lng": 104.1816,
+    "price_usd": 6,
+    "price_unit": "person",
+    "vibes": [
+      "food",
+      "culture"
+    ],
+    "languages": [
+      "km",
+      "en"
+    ],
+    "phone": "+855 12 000 195",
+    "description": "Traditional Khmer dishes with local pepper."
+  },
+  {
+    "licence_no": "MOT-KPT-RT-2025-0097",
+    "name": "Bokor Viewpoint Café",
+    "category": "restaurant",
+    "province": "KAMPOT",
+    "status": "ACTIVE",
+    "issued_on": "2025-08-15",
+    "expires_on": "2028-08-14",
+    "district": "Bokor",
+    "lat": 10.6238,
+    "lng": 104.0302,
+    "price_usd": 7,
+    "price_unit": "person",
+    "vibes": [
+      "nature",
+      "chill"
+    ],
+    "languages": [
+      "km",
+      "en"
+    ],
+    "phone": "+855 12 000 197",
+    "description": "Coffee and lunch at the top of Bokor."
+  },
+  {
+    "licence_no": "MOT-KPT-RT-2025-0098",
+    "name": "Night Lantern Riverside Bar",
+    "category": "restaurant",
+    "province": "KAMPOT",
+    "status": "ACTIVE",
+    "issued_on": "2025-09-15",
+    "expires_on": "2028-09-14",
+    "district": "Kampot City",
+    "lat": 10.6165,
+    "lng": 104.1784,
+    "price_usd": 8,
+    "price_unit": "person",
+    "vibes": [
+      "nightlife",
+      "chill"
+    ],
+    "languages": [
+      "km",
+      "en"
+    ],
+    "phone": "+855 12 000 198",
+    "description": "Riverside drinks and live acoustic music on weekends."
+  },
+  {
+    "licence_no": "MOT-KPT-RT-2025-0099",
+    "name": "Green Leaf Vegetarian Café",
+    "category": "restaurant",
+    "province": "KAMPOT",
+    "status": "ACTIVE",
+    "issued_on": "2025-01-15",
+    "expires_on": "2028-01-14",
+    "district": "Kampot City",
+    "lat": 10.6115,
+    "lng": 104.1829,
+    "price_usd": 5,
+    "price_unit": "person",
+    "vibes": [
+      "food",
+      "chill"
+    ],
+    "languages": [
+      "km",
+      "en"
+    ],
+    "phone": "+855 12 000 199",
+    "description": "Vegetarian Khmer and Western food."
+  },
+  {
+    "licence_no": "MOT-KPT-GH-2022-0036",
+    "name": "Sunset Hammock Guesthouse",
+    "category": "guesthouse",
+    "province": "KAMPOT",
+    "status": "EXPIRED",
+    "issued_on": "2022-01-15",
+    "expires_on": "2025-08-31",
+    "district": "Kampot City",
+    "lat": 10.6177,
+    "lng": 104.1778,
+    "price_usd": 9,
+    "price_unit": "night",
+    "vibes": [
+      "chill"
+    ],
+    "languages": [
+      "km",
+      "en"
+    ],
+    "phone": "+855 12 000 136",
+    "description": "Licence expired — must not appear in itineraries."
+  },
+  {
+    "licence_no": "MOT-KPT-TO-2025-0079",
+    "name": "Fast Bokor Moto Tours",
+    "category": "tour_operator",
+    "province": "KAMPOT",
+    "status": "SUSPENDED",
+    "issued_on": "2025-08-15",
+    "expires_on": "2028-08-14",
+    "district": "Kampot City",
+    "lat": 10.6124,
+    "lng": 104.1838,
+    "price_usd": 18,
+    "price_unit": "person",
+    "vibes": [
+      "adventure"
+    ],
+    "languages": [
+      "km",
+      "en"
+    ],
+    "phone": "+855 12 000 179",
+    "description": "Licence suspended after safety complaints — must not appear."
+  },
+  {
+    "licence_no": "MOT-KPT-TG-2021-0063",
+    "name": "Guide: Keo Rithy",
+    "category": "tour_guide",
+    "province": "KAMPOT",
+    "status": "EXPIRED",
+    "issued_on": "2021-01-15",
+    "expires_on": "2024-12-31",
+    "district": "Kampot City",
+    "lat": 10.6104,
+    "lng": 104.1815,
+    "price_usd": 20,
+    "price_unit": "day",
+    "vibes": [
+      "nature"
+    ],
+    "languages": [
+      "km",
+      "en"
+    ],
+    "phone": "+855 12 000 163",
+    "description": "Licence expired — must not appear."
+  }
+]

@@ -1,0 +1,7129 @@
+[
+  {
+    "trip_id": "TRIP-00122",
+    "created_at": "2026-11-30T20:40:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-02",
+    "end_date": "2026-12-04",
+    "nights": 2,
+    "group_size": 2,
+    "traveller_type": "couple",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 54,
+    "vibes": [
+      "culture",
+      "chill",
+      "adventure"
+    ],
+    "pass_purchased": true,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00265",
+    "created_at": "2026-11-30T08:50:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-03",
+    "end_date": "2026-12-06",
+    "nights": 3,
+    "group_size": 3,
+    "traveller_type": "student",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 34,
+    "vibes": [
+      "chill"
+    ],
+    "pass_purchased": true,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00268",
+    "created_at": "2026-11-15T16:47:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-03",
+    "end_date": "2026-12-05",
+    "nights": 2,
+    "group_size": 5,
+    "traveller_type": "student",
+    "origin_province": "Kampong Speu",
+    "budget_usd_per_person_day": 41,
+    "vibes": [
+      "adventure",
+      "nature",
+      "nightlife"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00050",
+    "created_at": "2026-11-13T21:31:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-04",
+    "end_date": "2026-12-06",
+    "nights": 2,
+    "group_size": 4,
+    "traveller_type": "student",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 35,
+    "vibes": [
+      "nightlife",
+      "nature"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": false
+  },
+  {
+    "trip_id": "TRIP-00072",
+    "created_at": "2026-11-22T20:34:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-04",
+    "end_date": "2026-12-05",
+    "nights": 1,
+    "group_size": 4,
+    "traveller_type": "family",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 66,
+    "vibes": [
+      "nature",
+      "chill",
+      "food"
+    ],
+    "pass_purchased": true,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00119",
+    "created_at": "2026-11-16T10:26:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-04",
+    "end_date": "2026-12-05",
+    "nights": 1,
+    "group_size": 2,
+    "traveller_type": "couple",
+    "origin_province": "Takeo",
+    "budget_usd_per_person_day": 64,
+    "vibes": [
+      "culture",
+      "nightlife"
+    ],
+    "pass_purchased": true,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00133",
+    "created_at": "2026-12-02T08:19:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-04",
+    "end_date": "2026-12-06",
+    "nights": 2,
+    "group_size": 2,
+    "traveller_type": "student",
+    "origin_province": "Siem Reap",
+    "budget_usd_per_person_day": 36,
+    "vibes": [
+      "nature",
+      "adventure"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00144",
+    "created_at": "2026-11-24T19:59:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-04",
+    "end_date": "2026-12-05",
+    "nights": 1,
+    "group_size": 2,
+    "traveller_type": "student",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 30,
+    "vibes": [
+      "nature",
+      "nightlife"
+    ],
+    "pass_purchased": true,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00160",
+    "created_at": "2026-11-26T09:27:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-04",
+    "end_date": "2026-12-05",
+    "nights": 1,
+    "group_size": 6,
+    "traveller_type": "family",
+    "origin_province": "Battambang",
+    "budget_usd_per_person_day": 48,
+    "vibes": [
+      "food",
+      "culture",
+      "adventure"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00171",
+    "created_at": "2026-11-27T15:04:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-04",
+    "end_date": "2026-12-05",
+    "nights": 1,
+    "group_size": 1,
+    "traveller_type": "young_professional",
+    "origin_province": "Kandal",
+    "budget_usd_per_person_day": 56,
+    "vibes": [
+      "nature",
+      "chill"
+    ],
+    "pass_purchased": true,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00183",
+    "created_at": "2026-11-19T14:02:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-04",
+    "end_date": "2026-12-05",
+    "nights": 1,
+    "group_size": 4,
+    "traveller_type": "student",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 41,
+    "vibes": [
+      "nature",
+      "adventure"
+    ],
+    "pass_purchased": true,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00186",
+    "created_at": "2026-11-25T22:03:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-04",
+    "end_date": "2026-12-05",
+    "nights": 1,
+    "group_size": 4,
+    "traveller_type": "student",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 31,
+    "vibes": [
+      "nightlife"
+    ],
+    "pass_purchased": true,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00198",
+    "created_at": "2026-11-24T07:41:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-04",
+    "end_date": "2026-12-05",
+    "nights": 1,
+    "group_size": 4,
+    "traveller_type": "student",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 25,
+    "vibes": [
+      "culture",
+      "nature",
+      "food"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00209",
+    "created_at": "2026-11-27T15:15:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-04",
+    "end_date": "2026-12-06",
+    "nights": 2,
+    "group_size": 2,
+    "traveller_type": "foreign_tourist",
+    "origin_province": "Overseas",
+    "budget_usd_per_person_day": 80,
+    "vibes": [
+      "chill"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00222",
+    "created_at": "2026-11-30T10:58:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-04",
+    "end_date": "2026-12-05",
+    "nights": 1,
+    "group_size": 2,
+    "traveller_type": "student",
+    "origin_province": "Preah Sihanouk",
+    "budget_usd_per_person_day": 38,
+    "vibes": [
+      "nature"
+    ],
+    "pass_purchased": true,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00262",
+    "created_at": "2026-11-19T15:04:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-04",
+    "end_date": "2026-12-05",
+    "nights": 1,
+    "group_size": 1,
+    "traveller_type": "young_professional",
+    "origin_province": "Kandal",
+    "budget_usd_per_person_day": 68,
+    "vibes": [
+      "nature",
+      "nightlife"
+    ],
+    "pass_purchased": true,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00010",
+    "created_at": "2026-11-14T19:00:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-05",
+    "end_date": "2026-12-06",
+    "nights": 1,
+    "group_size": 3,
+    "traveller_type": "family",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 52,
+    "vibes": [
+      "nightlife",
+      "chill",
+      "nature"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00015",
+    "created_at": "2026-11-28T07:32:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-05",
+    "end_date": "2026-12-06",
+    "nights": 1,
+    "group_size": 3,
+    "traveller_type": "student",
+    "origin_province": "Siem Reap",
+    "budget_usd_per_person_day": 38,
+    "vibes": [
+      "nature",
+      "chill"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00016",
+    "created_at": "2026-11-19T09:04:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-05",
+    "end_date": "2026-12-07",
+    "nights": 2,
+    "group_size": 1,
+    "traveller_type": "foreign_tourist",
+    "origin_province": "Overseas",
+    "budget_usd_per_person_day": 69,
+    "vibes": [
+      "culture"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00028",
+    "created_at": "2026-11-26T14:16:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-05",
+    "end_date": "2026-12-07",
+    "nights": 2,
+    "group_size": 2,
+    "traveller_type": "couple",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 51,
+    "vibes": [
+      "nature"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00056",
+    "created_at": "2026-11-25T13:22:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-05",
+    "end_date": "2026-12-07",
+    "nights": 2,
+    "group_size": 2,
+    "traveller_type": "couple",
+    "origin_province": "Kampong Speu",
+    "budget_usd_per_person_day": 52,
+    "vibes": [
+      "food",
+      "chill"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00084",
+    "created_at": "2026-11-22T19:05:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-05",
+    "end_date": "2026-12-06",
+    "nights": 1,
+    "group_size": 3,
+    "traveller_type": "young_professional",
+    "origin_province": "Preah Sihanouk",
+    "budget_usd_per_person_day": 58,
+    "vibes": [
+      "nightlife",
+      "nature",
+      "chill"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00106",
+    "created_at": "2026-11-24T13:20:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-05",
+    "end_date": "2026-12-07",
+    "nights": 2,
+    "group_size": 2,
+    "traveller_type": "foreign_tourist",
+    "origin_province": "Overseas",
+    "budget_usd_per_person_day": 76,
+    "vibes": [
+      "nature",
+      "chill"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00112",
+    "created_at": "2026-11-19T12:35:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-05",
+    "end_date": "2026-12-06",
+    "nights": 1,
+    "group_size": 4,
+    "traveller_type": "student",
+    "origin_province": "Siem Reap",
+    "budget_usd_per_person_day": 43,
+    "vibes": [
+      "nature",
+      "chill"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00115",
+    "created_at": "2026-11-18T10:06:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-05",
+    "end_date": "2026-12-07",
+    "nights": 2,
+    "group_size": 6,
+    "traveller_type": "family",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 59,
+    "vibes": [
+      "food"
+    ],
+    "pass_purchased": true,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00290",
+    "created_at": "2026-11-29T17:19:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-05",
+    "end_date": "2026-12-07",
+    "nights": 2,
+    "group_size": 5,
+    "traveller_type": "student",
+    "origin_province": "Kampong Speu",
+    "budget_usd_per_person_day": 37,
+    "vibes": [
+      "chill"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00111",
+    "created_at": "2026-11-29T19:47:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-06",
+    "end_date": "2026-12-08",
+    "nights": 2,
+    "group_size": 6,
+    "traveller_type": "family",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 55,
+    "vibes": [
+      "culture",
+      "food",
+      "adventure"
+    ],
+    "pass_purchased": true,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00176",
+    "created_at": "2026-11-28T13:45:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-06",
+    "end_date": "2026-12-08",
+    "nights": 2,
+    "group_size": 3,
+    "traveller_type": "young_professional",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 55,
+    "vibes": [
+      "chill",
+      "adventure",
+      "nature"
+    ],
+    "pass_purchased": true,
+    "opt_in_share": false
+  },
+  {
+    "trip_id": "TRIP-00231",
+    "created_at": "2026-12-01T09:03:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-06",
+    "end_date": "2026-12-08",
+    "nights": 2,
+    "group_size": 2,
+    "traveller_type": "couple",
+    "origin_province": "Takeo",
+    "budget_usd_per_person_day": 50,
+    "vibes": [
+      "culture"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00060",
+    "created_at": "2026-11-20T07:57:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-07",
+    "end_date": "2026-12-08",
+    "nights": 1,
+    "group_size": 2,
+    "traveller_type": "young_professional",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 61,
+    "vibes": [
+      "adventure",
+      "culture",
+      "food"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00130",
+    "created_at": "2026-11-17T15:03:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-07",
+    "end_date": "2026-12-09",
+    "nights": 2,
+    "group_size": 4,
+    "traveller_type": "student",
+    "origin_province": "Siem Reap",
+    "budget_usd_per_person_day": 36,
+    "vibes": [
+      "adventure",
+      "chill",
+      "nature"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00267",
+    "created_at": "2026-12-02T18:13:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-07",
+    "end_date": "2026-12-09",
+    "nights": 2,
+    "group_size": 3,
+    "traveller_type": "student",
+    "origin_province": "Takeo",
+    "budget_usd_per_person_day": 44,
+    "vibes": [
+      "culture"
+    ],
+    "pass_purchased": true,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00264",
+    "created_at": "2026-11-20T10:57:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-08",
+    "end_date": "2026-12-11",
+    "nights": 3,
+    "group_size": 4,
+    "traveller_type": "young_professional",
+    "origin_province": "Kandal",
+    "budget_usd_per_person_day": 58,
+    "vibes": [
+      "food",
+      "nightlife"
+    ],
+    "pass_purchased": true,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00047",
+    "created_at": "2026-11-18T17:05:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-09",
+    "end_date": "2026-12-10",
+    "nights": 1,
+    "group_size": 6,
+    "traveller_type": "family",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 52,
+    "vibes": [
+      "food"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00092",
+    "created_at": "2026-12-01T17:49:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-09",
+    "end_date": "2026-12-11",
+    "nights": 2,
+    "group_size": 2,
+    "traveller_type": "couple",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 59,
+    "vibes": [
+      "culture",
+      "food"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00163",
+    "created_at": "2026-12-01T09:38:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-09",
+    "end_date": "2026-12-11",
+    "nights": 2,
+    "group_size": 6,
+    "traveller_type": "student",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 41,
+    "vibes": [
+      "adventure",
+      "chill",
+      "nature"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00258",
+    "created_at": "2026-11-21T20:35:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-09",
+    "end_date": "2026-12-12",
+    "nights": 3,
+    "group_size": 3,
+    "traveller_type": "student",
+    "origin_province": "Battambang",
+    "budget_usd_per_person_day": 35,
+    "vibes": [
+      "culture",
+      "nightlife"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00004",
+    "created_at": "2026-11-27T09:13:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-10",
+    "end_date": "2026-12-12",
+    "nights": 2,
+    "group_size": 4,
+    "traveller_type": "young_professional",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 61,
+    "vibes": [
+      "nature",
+      "chill",
+      "nightlife"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00136",
+    "created_at": "2026-12-03T14:47:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-10",
+    "end_date": "2026-12-12",
+    "nights": 2,
+    "group_size": 1,
+    "traveller_type": "foreign_tourist",
+    "origin_province": "Overseas",
+    "budget_usd_per_person_day": 72,
+    "vibes": [
+      "food",
+      "adventure"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00143",
+    "created_at": "2026-11-23T12:38:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-10",
+    "end_date": "2026-12-12",
+    "nights": 2,
+    "group_size": 2,
+    "traveller_type": "couple",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 64,
+    "vibes": [
+      "nature",
+      "chill"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00213",
+    "created_at": "2026-11-28T16:43:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-10",
+    "end_date": "2026-12-11",
+    "nights": 1,
+    "group_size": 5,
+    "traveller_type": "student",
+    "origin_province": "Battambang",
+    "budget_usd_per_person_day": 44,
+    "vibes": [
+      "nature"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00013",
+    "created_at": "2026-11-23T07:46:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-11",
+    "end_date": "2026-12-13",
+    "nights": 2,
+    "group_size": 6,
+    "traveller_type": "student",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 44,
+    "vibes": [
+      "culture",
+      "nature"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00108",
+    "created_at": "2026-12-03T11:36:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-11",
+    "end_date": "2026-12-13",
+    "nights": 2,
+    "group_size": 5,
+    "traveller_type": "student",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 26,
+    "vibes": [
+      "nature",
+      "chill",
+      "nightlife"
+    ],
+    "pass_purchased": true,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00114",
+    "created_at": "2026-12-08T20:21:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-11",
+    "end_date": "2026-12-14",
+    "nights": 3,
+    "group_size": 2,
+    "traveller_type": "student",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 29,
+    "vibes": [
+      "food",
+      "chill"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00125",
+    "created_at": "2026-12-01T15:53:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-11",
+    "end_date": "2026-12-13",
+    "nights": 2,
+    "group_size": 2,
+    "traveller_type": "young_professional",
+    "origin_province": "Kampong Speu",
+    "budget_usd_per_person_day": 49,
+    "vibes": [
+      "culture",
+      "chill"
+    ],
+    "pass_purchased": true,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00138",
+    "created_at": "2026-12-07T19:11:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-11",
+    "end_date": "2026-12-13",
+    "nights": 2,
+    "group_size": 3,
+    "traveller_type": "family",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 55,
+    "vibes": [
+      "nature"
+    ],
+    "pass_purchased": true,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00181",
+    "created_at": "2026-11-28T07:10:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-11",
+    "end_date": "2026-12-14",
+    "nights": 3,
+    "group_size": 2,
+    "traveller_type": "young_professional",
+    "origin_province": "Kampong Speu",
+    "budget_usd_per_person_day": 54,
+    "vibes": [
+      "nature"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00219",
+    "created_at": "2026-12-04T19:11:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-11",
+    "end_date": "2026-12-12",
+    "nights": 1,
+    "group_size": 3,
+    "traveller_type": "student",
+    "origin_province": "Preah Sihanouk",
+    "budget_usd_per_person_day": 27,
+    "vibes": [
+      "culture"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00006",
+    "created_at": "2026-11-29T13:10:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-12",
+    "end_date": "2026-12-14",
+    "nights": 2,
+    "group_size": 2,
+    "traveller_type": "student",
+    "origin_province": "Takeo",
+    "budget_usd_per_person_day": 33,
+    "vibes": [
+      "food",
+      "adventure"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00007",
+    "created_at": "2026-11-29T15:43:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-12",
+    "end_date": "2026-12-14",
+    "nights": 2,
+    "group_size": 3,
+    "traveller_type": "young_professional",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 65,
+    "vibes": [
+      "nature",
+      "nightlife"
+    ],
+    "pass_purchased": true,
+    "opt_in_share": false
+  },
+  {
+    "trip_id": "TRIP-00159",
+    "created_at": "2026-11-30T12:00:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-12",
+    "end_date": "2026-12-13",
+    "nights": 1,
+    "group_size": 5,
+    "traveller_type": "student",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 36,
+    "vibes": [
+      "chill",
+      "food"
+    ],
+    "pass_purchased": true,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00161",
+    "created_at": "2026-12-07T07:07:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-12",
+    "end_date": "2026-12-14",
+    "nights": 2,
+    "group_size": 4,
+    "traveller_type": "family",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 60,
+    "vibes": [
+      "culture",
+      "nature"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": false
+  },
+  {
+    "trip_id": "TRIP-00178",
+    "created_at": "2026-11-26T13:04:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-12",
+    "end_date": "2026-12-13",
+    "nights": 1,
+    "group_size": 3,
+    "traveller_type": "family",
+    "origin_province": "Battambang",
+    "budget_usd_per_person_day": 63,
+    "vibes": [
+      "nature",
+      "chill",
+      "nightlife"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00225",
+    "created_at": "2026-11-22T16:29:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-12",
+    "end_date": "2026-12-14",
+    "nights": 2,
+    "group_size": 4,
+    "traveller_type": "family",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 60,
+    "vibes": [
+      "chill",
+      "culture",
+      "food"
+    ],
+    "pass_purchased": true,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00278",
+    "created_at": "2026-11-24T13:17:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-12",
+    "end_date": "2026-12-13",
+    "nights": 1,
+    "group_size": 4,
+    "traveller_type": "family",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 49,
+    "vibes": [
+      "nature",
+      "culture",
+      "nightlife"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00204",
+    "created_at": "2026-12-06T09:26:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-13",
+    "end_date": "2026-12-15",
+    "nights": 2,
+    "group_size": 3,
+    "traveller_type": "family",
+    "origin_province": "Siem Reap",
+    "budget_usd_per_person_day": 52,
+    "vibes": [
+      "nightlife",
+      "chill"
+    ],
+    "pass_purchased": true,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00124",
+    "created_at": "2026-11-30T21:23:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-14",
+    "end_date": "2026-12-16",
+    "nights": 2,
+    "group_size": 4,
+    "traveller_type": "student",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 29,
+    "vibes": [
+      "culture",
+      "food",
+      "chill"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00217",
+    "created_at": "2026-12-06T22:45:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-14",
+    "end_date": "2026-12-17",
+    "nights": 3,
+    "group_size": 1,
+    "traveller_type": "foreign_tourist",
+    "origin_province": "Overseas",
+    "budget_usd_per_person_day": 77,
+    "vibes": [
+      "food",
+      "chill",
+      "nightlife"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00255",
+    "created_at": "2026-11-28T09:15:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-14",
+    "end_date": "2026-12-15",
+    "nights": 1,
+    "group_size": 3,
+    "traveller_type": "student",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 36,
+    "vibes": [
+      "nightlife"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00024",
+    "created_at": "2026-11-27T16:59:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-15",
+    "end_date": "2026-12-17",
+    "nights": 2,
+    "group_size": 3,
+    "traveller_type": "student",
+    "origin_province": "Kampong Speu",
+    "budget_usd_per_person_day": 39,
+    "vibes": [
+      "nature",
+      "nightlife",
+      "chill"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00033",
+    "created_at": "2026-12-08T13:41:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-15",
+    "end_date": "2026-12-17",
+    "nights": 2,
+    "group_size": 4,
+    "traveller_type": "student",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 45,
+    "vibes": [
+      "nature"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00048",
+    "created_at": "2026-11-27T13:07:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-15",
+    "end_date": "2026-12-16",
+    "nights": 1,
+    "group_size": 2,
+    "traveller_type": "foreign_tourist",
+    "origin_province": "Overseas",
+    "budget_usd_per_person_day": 77,
+    "vibes": [
+      "nightlife",
+      "adventure",
+      "nature"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00128",
+    "created_at": "2026-12-03T20:44:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-15",
+    "end_date": "2026-12-16",
+    "nights": 1,
+    "group_size": 2,
+    "traveller_type": "student",
+    "origin_province": "Battambang",
+    "budget_usd_per_person_day": 30,
+    "vibes": [
+      "nature"
+    ],
+    "pass_purchased": true,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00027",
+    "created_at": "2026-12-09T15:43:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-16",
+    "end_date": "2026-12-17",
+    "nights": 1,
+    "group_size": 2,
+    "traveller_type": "foreign_tourist",
+    "origin_province": "Overseas",
+    "budget_usd_per_person_day": 84,
+    "vibes": [
+      "nightlife"
+    ],
+    "pass_purchased": true,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00291",
+    "created_at": "2026-11-27T10:57:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-18",
+    "end_date": "2026-12-20",
+    "nights": 2,
+    "group_size": 2,
+    "traveller_type": "couple",
+    "origin_province": "Kampong Speu",
+    "budget_usd_per_person_day": 66,
+    "vibes": [
+      "chill",
+      "culture"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00292",
+    "created_at": "2026-11-27T14:15:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-18",
+    "end_date": "2026-12-20",
+    "nights": 2,
+    "group_size": 3,
+    "traveller_type": "student",
+    "origin_province": "Kandal",
+    "budget_usd_per_person_day": 43,
+    "vibes": [
+      "nature",
+      "chill"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00294",
+    "created_at": "2026-12-08T19:45:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-18",
+    "end_date": "2026-12-20",
+    "nights": 2,
+    "group_size": 2,
+    "traveller_type": "couple",
+    "origin_province": "Takeo",
+    "budget_usd_per_person_day": 67,
+    "vibes": [
+      "nature",
+      "chill"
+    ],
+    "pass_purchased": true,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00296",
+    "created_at": "2026-12-03T14:31:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-18",
+    "end_date": "2026-12-20",
+    "nights": 2,
+    "group_size": 5,
+    "traveller_type": "student",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 33,
+    "vibes": [
+      "nightlife",
+      "adventure"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00297",
+    "created_at": "2026-12-16T11:59:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-18",
+    "end_date": "2026-12-19",
+    "nights": 1,
+    "group_size": 5,
+    "traveller_type": "student",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 31,
+    "vibes": [
+      "culture"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00299",
+    "created_at": "2026-11-30T20:46:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-18",
+    "end_date": "2026-12-20",
+    "nights": 2,
+    "group_size": 3,
+    "traveller_type": "young_professional",
+    "origin_province": "Siem Reap",
+    "budget_usd_per_person_day": 68,
+    "vibes": [
+      "chill",
+      "nightlife",
+      "nature"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00302",
+    "created_at": "2026-12-08T18:01:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-18",
+    "end_date": "2026-12-20",
+    "nights": 2,
+    "group_size": 3,
+    "traveller_type": "student",
+    "origin_province": "Takeo",
+    "budget_usd_per_person_day": 34,
+    "vibes": [
+      "culture",
+      "chill",
+      "nightlife"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00305",
+    "created_at": "2026-12-07T07:53:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-18",
+    "end_date": "2026-12-20",
+    "nights": 2,
+    "group_size": 3,
+    "traveller_type": "young_professional",
+    "origin_province": "Takeo",
+    "budget_usd_per_person_day": 68,
+    "vibes": [
+      "culture"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00307",
+    "created_at": "2026-12-05T11:31:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-18",
+    "end_date": "2026-12-20",
+    "nights": 2,
+    "group_size": 2,
+    "traveller_type": "couple",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 56,
+    "vibes": [
+      "culture",
+      "nature",
+      "nightlife"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00310",
+    "created_at": "2026-12-15T15:26:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-18",
+    "end_date": "2026-12-20",
+    "nights": 2,
+    "group_size": 4,
+    "traveller_type": "family",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 65,
+    "vibes": [
+      "culture"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00312",
+    "created_at": "2026-12-14T16:37:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-18",
+    "end_date": "2026-12-20",
+    "nights": 2,
+    "group_size": 4,
+    "traveller_type": "student",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 38,
+    "vibes": [
+      "culture",
+      "nature",
+      "chill"
+    ],
+    "pass_purchased": true,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00313",
+    "created_at": "2026-12-08T14:47:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-18",
+    "end_date": "2026-12-20",
+    "nights": 2,
+    "group_size": 2,
+    "traveller_type": "couple",
+    "origin_province": "Takeo",
+    "budget_usd_per_person_day": 66,
+    "vibes": [
+      "chill",
+      "nightlife",
+      "culture"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00314",
+    "created_at": "2026-12-14T13:11:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-18",
+    "end_date": "2026-12-20",
+    "nights": 2,
+    "group_size": 3,
+    "traveller_type": "student",
+    "origin_province": "Takeo",
+    "budget_usd_per_person_day": 36,
+    "vibes": [
+      "adventure",
+      "nature"
+    ],
+    "pass_purchased": true,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00315",
+    "created_at": "2026-12-05T11:11:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-18",
+    "end_date": "2026-12-20",
+    "nights": 2,
+    "group_size": 5,
+    "traveller_type": "family",
+    "origin_province": "Siem Reap",
+    "budget_usd_per_person_day": 56,
+    "vibes": [
+      "nature",
+      "nightlife"
+    ],
+    "pass_purchased": true,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00320",
+    "created_at": "2026-12-11T14:03:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-18",
+    "end_date": "2026-12-20",
+    "nights": 2,
+    "group_size": 2,
+    "traveller_type": "couple",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 54,
+    "vibes": [
+      "chill",
+      "nature",
+      "adventure"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00322",
+    "created_at": "2026-12-01T18:31:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-18",
+    "end_date": "2026-12-19",
+    "nights": 1,
+    "group_size": 6,
+    "traveller_type": "student",
+    "origin_province": "Kampong Speu",
+    "budget_usd_per_person_day": 28,
+    "vibes": [
+      "nature",
+      "adventure",
+      "chill"
+    ],
+    "pass_purchased": true,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00324",
+    "created_at": "2026-12-12T17:57:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-18",
+    "end_date": "2026-12-19",
+    "nights": 1,
+    "group_size": 5,
+    "traveller_type": "student",
+    "origin_province": "Siem Reap",
+    "budget_usd_per_person_day": 32,
+    "vibes": [
+      "food",
+      "culture",
+      "chill"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00326",
+    "created_at": "2026-11-30T18:11:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-18",
+    "end_date": "2026-12-19",
+    "nights": 1,
+    "group_size": 4,
+    "traveller_type": "young_professional",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 59,
+    "vibes": [
+      "adventure",
+      "chill"
+    ],
+    "pass_purchased": true,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00327",
+    "created_at": "2026-12-08T14:41:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-18",
+    "end_date": "2026-12-20",
+    "nights": 2,
+    "group_size": 4,
+    "traveller_type": "student",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 27,
+    "vibes": [
+      "food"
+    ],
+    "pass_purchased": true,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00331",
+    "created_at": "2026-12-08T16:02:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-18",
+    "end_date": "2026-12-20",
+    "nights": 2,
+    "group_size": 1,
+    "traveller_type": "foreign_tourist",
+    "origin_province": "Overseas",
+    "budget_usd_per_person_day": 66,
+    "vibes": [
+      "food",
+      "culture",
+      "nightlife"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00333",
+    "created_at": "2026-12-10T15:44:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-18",
+    "end_date": "2026-12-19",
+    "nights": 1,
+    "group_size": 4,
+    "traveller_type": "young_professional",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 59,
+    "vibes": [
+      "food",
+      "chill"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00334",
+    "created_at": "2026-12-09T12:26:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-18",
+    "end_date": "2026-12-20",
+    "nights": 2,
+    "group_size": 6,
+    "traveller_type": "student",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 42,
+    "vibes": [
+      "chill",
+      "nightlife"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00337",
+    "created_at": "2026-11-27T15:44:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-18",
+    "end_date": "2026-12-20",
+    "nights": 2,
+    "group_size": 6,
+    "traveller_type": "family",
+    "origin_province": "Takeo",
+    "budget_usd_per_person_day": 54,
+    "vibes": [
+      "adventure"
+    ],
+    "pass_purchased": true,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00338",
+    "created_at": "2026-12-07T11:03:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-18",
+    "end_date": "2026-12-20",
+    "nights": 2,
+    "group_size": 1,
+    "traveller_type": "young_professional",
+    "origin_province": "Takeo",
+    "budget_usd_per_person_day": 59,
+    "vibes": [
+      "nightlife",
+      "nature"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00341",
+    "created_at": "2026-11-29T17:12:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-18",
+    "end_date": "2026-12-20",
+    "nights": 2,
+    "group_size": 3,
+    "traveller_type": "student",
+    "origin_province": "Siem Reap",
+    "budget_usd_per_person_day": 30,
+    "vibes": [
+      "nightlife",
+      "nature",
+      "chill"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00344",
+    "created_at": "2026-12-02T20:58:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-18",
+    "end_date": "2026-12-20",
+    "nights": 2,
+    "group_size": 5,
+    "traveller_type": "student",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 28,
+    "vibes": [
+      "nature",
+      "adventure"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00345",
+    "created_at": "2026-12-12T07:31:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-18",
+    "end_date": "2026-12-19",
+    "nights": 1,
+    "group_size": 3,
+    "traveller_type": "student",
+    "origin_province": "Siem Reap",
+    "budget_usd_per_person_day": 32,
+    "vibes": [
+      "nature"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00348",
+    "created_at": "2026-12-10T07:01:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-18",
+    "end_date": "2026-12-19",
+    "nights": 1,
+    "group_size": 4,
+    "traveller_type": "student",
+    "origin_province": "Takeo",
+    "budget_usd_per_person_day": 39,
+    "vibes": [
+      "chill",
+      "food",
+      "nature"
+    ],
+    "pass_purchased": true,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00350",
+    "created_at": "2026-12-07T17:35:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-18",
+    "end_date": "2026-12-19",
+    "nights": 1,
+    "group_size": 4,
+    "traveller_type": "student",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 37,
+    "vibes": [
+      "nature"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00351",
+    "created_at": "2026-12-06T11:17:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-18",
+    "end_date": "2026-12-20",
+    "nights": 2,
+    "group_size": 4,
+    "traveller_type": "student",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 36,
+    "vibes": [
+      "chill",
+      "nightlife",
+      "culture"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00352",
+    "created_at": "2026-12-07T22:16:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-18",
+    "end_date": "2026-12-20",
+    "nights": 2,
+    "group_size": 2,
+    "traveller_type": "young_professional",
+    "origin_province": "Siem Reap",
+    "budget_usd_per_person_day": 60,
+    "vibes": [
+      "nightlife"
+    ],
+    "pass_purchased": true,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00353",
+    "created_at": "2026-12-07T07:32:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-18",
+    "end_date": "2026-12-20",
+    "nights": 2,
+    "group_size": 2,
+    "traveller_type": "student",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 30,
+    "vibes": [
+      "chill",
+      "culture"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00355",
+    "created_at": "2026-11-29T15:15:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-18",
+    "end_date": "2026-12-19",
+    "nights": 1,
+    "group_size": 2,
+    "traveller_type": "student",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 42,
+    "vibes": [
+      "chill",
+      "culture"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00356",
+    "created_at": "2026-12-03T10:12:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-18",
+    "end_date": "2026-12-20",
+    "nights": 2,
+    "group_size": 3,
+    "traveller_type": "young_professional",
+    "origin_province": "Siem Reap",
+    "budget_usd_per_person_day": 64,
+    "vibes": [
+      "chill",
+      "nightlife",
+      "nature"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00357",
+    "created_at": "2026-11-27T17:52:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-18",
+    "end_date": "2026-12-19",
+    "nights": 1,
+    "group_size": 2,
+    "traveller_type": "young_professional",
+    "origin_province": "Kandal",
+    "budget_usd_per_person_day": 67,
+    "vibes": [
+      "food",
+      "chill",
+      "nature"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00358",
+    "created_at": "2026-12-01T16:53:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-18",
+    "end_date": "2026-12-20",
+    "nights": 2,
+    "group_size": 4,
+    "traveller_type": "student",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 41,
+    "vibes": [
+      "nature"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00361",
+    "created_at": "2026-12-16T13:42:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-18",
+    "end_date": "2026-12-19",
+    "nights": 1,
+    "group_size": 2,
+    "traveller_type": "couple",
+    "origin_province": "Kampong Speu",
+    "budget_usd_per_person_day": 54,
+    "vibes": [
+      "nature",
+      "adventure",
+      "chill"
+    ],
+    "pass_purchased": true,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00362",
+    "created_at": "2026-12-12T09:04:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-18",
+    "end_date": "2026-12-20",
+    "nights": 2,
+    "group_size": 3,
+    "traveller_type": "student",
+    "origin_province": "Siem Reap",
+    "budget_usd_per_person_day": 38,
+    "vibes": [
+      "nature",
+      "chill"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00363",
+    "created_at": "2026-12-06T16:01:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-18",
+    "end_date": "2026-12-20",
+    "nights": 2,
+    "group_size": 3,
+    "traveller_type": "student",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 34,
+    "vibes": [
+      "food",
+      "culture",
+      "nature"
+    ],
+    "pass_purchased": true,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00364",
+    "created_at": "2026-12-13T19:56:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-18",
+    "end_date": "2026-12-20",
+    "nights": 2,
+    "group_size": 3,
+    "traveller_type": "family",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 54,
+    "vibes": [
+      "adventure",
+      "culture"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00365",
+    "created_at": "2026-12-01T18:37:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-18",
+    "end_date": "2026-12-19",
+    "nights": 1,
+    "group_size": 4,
+    "traveller_type": "student",
+    "origin_province": "Siem Reap",
+    "budget_usd_per_person_day": 27,
+    "vibes": [
+      "chill"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00366",
+    "created_at": "2026-11-28T07:01:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-18",
+    "end_date": "2026-12-19",
+    "nights": 1,
+    "group_size": 3,
+    "traveller_type": "student",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 27,
+    "vibes": [
+      "culture"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00368",
+    "created_at": "2026-12-05T16:38:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-18",
+    "end_date": "2026-12-20",
+    "nights": 2,
+    "group_size": 2,
+    "traveller_type": "couple",
+    "origin_province": "Siem Reap",
+    "budget_usd_per_person_day": 68,
+    "vibes": [
+      "nature"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00369",
+    "created_at": "2026-12-09T10:21:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-18",
+    "end_date": "2026-12-20",
+    "nights": 2,
+    "group_size": 2,
+    "traveller_type": "couple",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 52,
+    "vibes": [
+      "nightlife"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00371",
+    "created_at": "2026-12-12T07:25:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-18",
+    "end_date": "2026-12-20",
+    "nights": 2,
+    "group_size": 1,
+    "traveller_type": "young_professional",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 53,
+    "vibes": [
+      "nightlife",
+      "chill"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00372",
+    "created_at": "2026-12-14T21:16:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-18",
+    "end_date": "2026-12-20",
+    "nights": 2,
+    "group_size": 3,
+    "traveller_type": "young_professional",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 52,
+    "vibes": [
+      "food",
+      "culture"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00373",
+    "created_at": "2026-12-05T22:08:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-18",
+    "end_date": "2026-12-20",
+    "nights": 2,
+    "group_size": 4,
+    "traveller_type": "foreign_tourist",
+    "origin_province": "Overseas",
+    "budget_usd_per_person_day": 57,
+    "vibes": [
+      "chill"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00374",
+    "created_at": "2026-12-01T14:07:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-18",
+    "end_date": "2026-12-20",
+    "nights": 2,
+    "group_size": 4,
+    "traveller_type": "student",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 35,
+    "vibes": [
+      "culture",
+      "nightlife"
+    ],
+    "pass_purchased": true,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00375",
+    "created_at": "2026-12-05T15:47:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-18",
+    "end_date": "2026-12-20",
+    "nights": 2,
+    "group_size": 5,
+    "traveller_type": "family",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 66,
+    "vibes": [
+      "adventure",
+      "food"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00376",
+    "created_at": "2026-12-11T11:30:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-18",
+    "end_date": "2026-12-20",
+    "nights": 2,
+    "group_size": 4,
+    "traveller_type": "student",
+    "origin_province": "Takeo",
+    "budget_usd_per_person_day": 31,
+    "vibes": [
+      "chill",
+      "adventure",
+      "culture"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00378",
+    "created_at": "2026-11-27T10:36:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-18",
+    "end_date": "2026-12-20",
+    "nights": 2,
+    "group_size": 3,
+    "traveller_type": "young_professional",
+    "origin_province": "Kandal",
+    "budget_usd_per_person_day": 55,
+    "vibes": [
+      "nature",
+      "adventure"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00380",
+    "created_at": "2026-12-06T22:03:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-18",
+    "end_date": "2026-12-20",
+    "nights": 2,
+    "group_size": 2,
+    "traveller_type": "young_professional",
+    "origin_province": "Siem Reap",
+    "budget_usd_per_person_day": 66,
+    "vibes": [
+      "culture"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00381",
+    "created_at": "2026-12-02T11:50:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-18",
+    "end_date": "2026-12-20",
+    "nights": 2,
+    "group_size": 3,
+    "traveller_type": "student",
+    "origin_province": "Takeo",
+    "budget_usd_per_person_day": 28,
+    "vibes": [
+      "food"
+    ],
+    "pass_purchased": true,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00389",
+    "created_at": "2026-12-07T14:05:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-18",
+    "end_date": "2026-12-19",
+    "nights": 1,
+    "group_size": 3,
+    "traveller_type": "student",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 42,
+    "vibes": [
+      "nature",
+      "chill"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00391",
+    "created_at": "2026-12-08T11:30:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-18",
+    "end_date": "2026-12-20",
+    "nights": 2,
+    "group_size": 6,
+    "traveller_type": "student",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 45,
+    "vibes": [
+      "nature",
+      "chill",
+      "food"
+    ],
+    "pass_purchased": true,
+    "opt_in_share": false
+  },
+  {
+    "trip_id": "TRIP-00392",
+    "created_at": "2026-12-08T17:50:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-18",
+    "end_date": "2026-12-20",
+    "nights": 2,
+    "group_size": 1,
+    "traveller_type": "young_professional",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 47,
+    "vibes": [
+      "nightlife",
+      "nature",
+      "chill"
+    ],
+    "pass_purchased": true,
+    "opt_in_share": false
+  },
+  {
+    "trip_id": "TRIP-00393",
+    "created_at": "2026-12-13T08:13:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-18",
+    "end_date": "2026-12-20",
+    "nights": 2,
+    "group_size": 2,
+    "traveller_type": "young_professional",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 51,
+    "vibes": [
+      "chill",
+      "culture"
+    ],
+    "pass_purchased": true,
+    "opt_in_share": false
+  },
+  {
+    "trip_id": "TRIP-00394",
+    "created_at": "2026-12-01T17:55:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-18",
+    "end_date": "2026-12-20",
+    "nights": 2,
+    "group_size": 3,
+    "traveller_type": "student",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 41,
+    "vibes": [
+      "food",
+      "culture",
+      "adventure"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": false
+  },
+  {
+    "trip_id": "TRIP-00395",
+    "created_at": "2026-12-16T22:27:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-18",
+    "end_date": "2026-12-20",
+    "nights": 2,
+    "group_size": 6,
+    "traveller_type": "family",
+    "origin_province": "Takeo",
+    "budget_usd_per_person_day": 37,
+    "vibes": [
+      "culture",
+      "food"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": false
+  },
+  {
+    "trip_id": "TRIP-00396",
+    "created_at": "2026-12-09T16:59:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-18",
+    "end_date": "2026-12-20",
+    "nights": 2,
+    "group_size": 5,
+    "traveller_type": "family",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 38,
+    "vibes": [
+      "chill",
+      "nature",
+      "culture"
+    ],
+    "pass_purchased": true,
+    "opt_in_share": false
+  },
+  {
+    "trip_id": "TRIP-00293",
+    "created_at": "2026-12-01T09:58:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-19",
+    "end_date": "2026-12-20",
+    "nights": 1,
+    "group_size": 4,
+    "traveller_type": "young_professional",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 62,
+    "vibes": [
+      "nature",
+      "chill",
+      "food"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00295",
+    "created_at": "2026-12-03T12:13:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-19",
+    "end_date": "2026-12-20",
+    "nights": 1,
+    "group_size": 4,
+    "traveller_type": "young_professional",
+    "origin_province": "Siem Reap",
+    "budget_usd_per_person_day": 68,
+    "vibes": [
+      "food"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00298",
+    "created_at": "2026-12-03T20:48:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-19",
+    "end_date": "2026-12-20",
+    "nights": 1,
+    "group_size": 4,
+    "traveller_type": "student",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 40,
+    "vibes": [
+      "chill"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00300",
+    "created_at": "2026-12-16T17:08:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-19",
+    "end_date": "2026-12-20",
+    "nights": 1,
+    "group_size": 4,
+    "traveller_type": "student",
+    "origin_province": "Siem Reap",
+    "budget_usd_per_person_day": 40,
+    "vibes": [
+      "culture"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00301",
+    "created_at": "2026-12-02T15:53:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-19",
+    "end_date": "2026-12-20",
+    "nights": 1,
+    "group_size": 2,
+    "traveller_type": "student",
+    "origin_province": "Siem Reap",
+    "budget_usd_per_person_day": 40,
+    "vibes": [
+      "nightlife"
+    ],
+    "pass_purchased": true,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00303",
+    "created_at": "2026-12-15T21:16:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-19",
+    "end_date": "2026-12-20",
+    "nights": 1,
+    "group_size": 2,
+    "traveller_type": "young_professional",
+    "origin_province": "Siem Reap",
+    "budget_usd_per_person_day": 51,
+    "vibes": [
+      "nature",
+      "culture",
+      "chill"
+    ],
+    "pass_purchased": true,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00304",
+    "created_at": "2026-11-30T21:37:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-19",
+    "end_date": "2026-12-20",
+    "nights": 1,
+    "group_size": 4,
+    "traveller_type": "student",
+    "origin_province": "Siem Reap",
+    "budget_usd_per_person_day": 45,
+    "vibes": [
+      "nature",
+      "nightlife",
+      "culture"
+    ],
+    "pass_purchased": true,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00306",
+    "created_at": "2026-12-01T07:14:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-19",
+    "end_date": "2026-12-20",
+    "nights": 1,
+    "group_size": 5,
+    "traveller_type": "student",
+    "origin_province": "Takeo",
+    "budget_usd_per_person_day": 35,
+    "vibes": [
+      "adventure"
+    ],
+    "pass_purchased": true,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00308",
+    "created_at": "2026-12-17T13:50:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-19",
+    "end_date": "2026-12-20",
+    "nights": 1,
+    "group_size": 5,
+    "traveller_type": "student",
+    "origin_province": "Takeo",
+    "budget_usd_per_person_day": 37,
+    "vibes": [
+      "chill",
+      "nightlife"
+    ],
+    "pass_purchased": true,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00309",
+    "created_at": "2026-11-28T20:42:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-19",
+    "end_date": "2026-12-20",
+    "nights": 1,
+    "group_size": 3,
+    "traveller_type": "young_professional",
+    "origin_province": "Siem Reap",
+    "budget_usd_per_person_day": 50,
+    "vibes": [
+      "adventure"
+    ],
+    "pass_purchased": true,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00311",
+    "created_at": "2026-12-13T16:21:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-19",
+    "end_date": "2026-12-20",
+    "nights": 1,
+    "group_size": 3,
+    "traveller_type": "student",
+    "origin_province": "Takeo",
+    "budget_usd_per_person_day": 34,
+    "vibes": [
+      "culture"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00316",
+    "created_at": "2026-12-13T09:42:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-19",
+    "end_date": "2026-12-20",
+    "nights": 1,
+    "group_size": 3,
+    "traveller_type": "student",
+    "origin_province": "Siem Reap",
+    "budget_usd_per_person_day": 31,
+    "vibes": [
+      "culture"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00317",
+    "created_at": "2026-12-17T07:25:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-19",
+    "end_date": "2026-12-20",
+    "nights": 1,
+    "group_size": 3,
+    "traveller_type": "student",
+    "origin_province": "Takeo",
+    "budget_usd_per_person_day": 43,
+    "vibes": [
+      "adventure",
+      "nature",
+      "chill"
+    ],
+    "pass_purchased": true,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00318",
+    "created_at": "2026-12-08T20:48:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-19",
+    "end_date": "2026-12-20",
+    "nights": 1,
+    "group_size": 6,
+    "traveller_type": "family",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 64,
+    "vibes": [
+      "nightlife",
+      "nature",
+      "chill"
+    ],
+    "pass_purchased": true,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00319",
+    "created_at": "2026-12-04T12:10:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-19",
+    "end_date": "2026-12-20",
+    "nights": 1,
+    "group_size": 2,
+    "traveller_type": "young_professional",
+    "origin_province": "Kandal",
+    "budget_usd_per_person_day": 51,
+    "vibes": [
+      "culture"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00321",
+    "created_at": "2026-12-07T14:47:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-19",
+    "end_date": "2026-12-20",
+    "nights": 1,
+    "group_size": 2,
+    "traveller_type": "young_professional",
+    "origin_province": "Takeo",
+    "budget_usd_per_person_day": 56,
+    "vibes": [
+      "nature",
+      "chill",
+      "nightlife"
+    ],
+    "pass_purchased": true,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00323",
+    "created_at": "2026-12-10T10:37:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-19",
+    "end_date": "2026-12-20",
+    "nights": 1,
+    "group_size": 6,
+    "traveller_type": "family",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 61,
+    "vibes": [
+      "nightlife"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00325",
+    "created_at": "2026-12-08T08:19:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-19",
+    "end_date": "2026-12-20",
+    "nights": 1,
+    "group_size": 4,
+    "traveller_type": "student",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 28,
+    "vibes": [
+      "food",
+      "nightlife",
+      "chill"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00328",
+    "created_at": "2026-12-01T16:36:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-19",
+    "end_date": "2026-12-20",
+    "nights": 1,
+    "group_size": 2,
+    "traveller_type": "student",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 30,
+    "vibes": [
+      "food"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00329",
+    "created_at": "2026-12-07T12:31:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-19",
+    "end_date": "2026-12-20",
+    "nights": 1,
+    "group_size": 6,
+    "traveller_type": "student",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 29,
+    "vibes": [
+      "culture"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00330",
+    "created_at": "2026-12-12T13:36:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-19",
+    "end_date": "2026-12-20",
+    "nights": 1,
+    "group_size": 5,
+    "traveller_type": "family",
+    "origin_province": "Siem Reap",
+    "budget_usd_per_person_day": 65,
+    "vibes": [
+      "culture"
+    ],
+    "pass_purchased": true,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00332",
+    "created_at": "2026-12-07T22:37:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-19",
+    "end_date": "2026-12-20",
+    "nights": 1,
+    "group_size": 5,
+    "traveller_type": "student",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 30,
+    "vibes": [
+      "nightlife",
+      "nature"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00335",
+    "created_at": "2026-12-10T11:39:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-19",
+    "end_date": "2026-12-20",
+    "nights": 1,
+    "group_size": 4,
+    "traveller_type": "student",
+    "origin_province": "Siem Reap",
+    "budget_usd_per_person_day": 32,
+    "vibes": [
+      "culture",
+      "food"
+    ],
+    "pass_purchased": true,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00336",
+    "created_at": "2026-12-01T11:43:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-19",
+    "end_date": "2026-12-20",
+    "nights": 1,
+    "group_size": 3,
+    "traveller_type": "family",
+    "origin_province": "Kandal",
+    "budget_usd_per_person_day": 50,
+    "vibes": [
+      "nature",
+      "culture",
+      "nightlife"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00339",
+    "created_at": "2026-12-05T09:12:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-19",
+    "end_date": "2026-12-20",
+    "nights": 1,
+    "group_size": 6,
+    "traveller_type": "family",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 70,
+    "vibes": [
+      "culture",
+      "nightlife"
+    ],
+    "pass_purchased": true,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00340",
+    "created_at": "2026-12-16T20:30:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-19",
+    "end_date": "2026-12-20",
+    "nights": 1,
+    "group_size": 3,
+    "traveller_type": "young_professional",
+    "origin_province": "Takeo",
+    "budget_usd_per_person_day": 58,
+    "vibes": [
+      "nature",
+      "adventure",
+      "culture"
+    ],
+    "pass_purchased": true,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00342",
+    "created_at": "2026-12-04T22:56:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-19",
+    "end_date": "2026-12-20",
+    "nights": 1,
+    "group_size": 3,
+    "traveller_type": "student",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 37,
+    "vibes": [
+      "adventure",
+      "food",
+      "nightlife"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00343",
+    "created_at": "2026-12-13T10:20:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-19",
+    "end_date": "2026-12-20",
+    "nights": 1,
+    "group_size": 3,
+    "traveller_type": "student",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 26,
+    "vibes": [
+      "nature",
+      "chill"
+    ],
+    "pass_purchased": true,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00346",
+    "created_at": "2026-12-14T15:25:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-19",
+    "end_date": "2026-12-20",
+    "nights": 1,
+    "group_size": 2,
+    "traveller_type": "student",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 37,
+    "vibes": [
+      "food"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00347",
+    "created_at": "2026-12-02T16:47:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-19",
+    "end_date": "2026-12-20",
+    "nights": 1,
+    "group_size": 3,
+    "traveller_type": "young_professional",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 61,
+    "vibes": [
+      "culture",
+      "food"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00349",
+    "created_at": "2026-12-04T17:51:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-19",
+    "end_date": "2026-12-20",
+    "nights": 1,
+    "group_size": 3,
+    "traveller_type": "student",
+    "origin_province": "Takeo",
+    "budget_usd_per_person_day": 41,
+    "vibes": [
+      "nature",
+      "culture",
+      "chill"
+    ],
+    "pass_purchased": true,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00354",
+    "created_at": "2026-12-03T20:43:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-19",
+    "end_date": "2026-12-20",
+    "nights": 1,
+    "group_size": 4,
+    "traveller_type": "family",
+    "origin_province": "Siem Reap",
+    "budget_usd_per_person_day": 63,
+    "vibes": [
+      "culture"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00359",
+    "created_at": "2026-12-03T07:20:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-19",
+    "end_date": "2026-12-20",
+    "nights": 1,
+    "group_size": 3,
+    "traveller_type": "student",
+    "origin_province": "Siem Reap",
+    "budget_usd_per_person_day": 43,
+    "vibes": [
+      "culture",
+      "nightlife"
+    ],
+    "pass_purchased": true,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00360",
+    "created_at": "2026-12-02T11:45:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-19",
+    "end_date": "2026-12-20",
+    "nights": 1,
+    "group_size": 4,
+    "traveller_type": "student",
+    "origin_province": "Takeo",
+    "budget_usd_per_person_day": 32,
+    "vibes": [
+      "culture",
+      "nature"
+    ],
+    "pass_purchased": true,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00367",
+    "created_at": "2026-12-06T18:42:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-19",
+    "end_date": "2026-12-20",
+    "nights": 1,
+    "group_size": 1,
+    "traveller_type": "foreign_tourist",
+    "origin_province": "Overseas",
+    "budget_usd_per_person_day": 67,
+    "vibes": [
+      "food",
+      "adventure"
+    ],
+    "pass_purchased": true,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00370",
+    "created_at": "2026-12-09T08:20:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-19",
+    "end_date": "2026-12-20",
+    "nights": 1,
+    "group_size": 2,
+    "traveller_type": "young_professional",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 55,
+    "vibes": [
+      "chill",
+      "nature",
+      "food"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00377",
+    "created_at": "2026-12-08T15:41:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-19",
+    "end_date": "2026-12-20",
+    "nights": 1,
+    "group_size": 5,
+    "traveller_type": "student",
+    "origin_province": "Takeo",
+    "budget_usd_per_person_day": 27,
+    "vibes": [
+      "culture"
+    ],
+    "pass_purchased": true,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00379",
+    "created_at": "2026-12-17T07:04:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-19",
+    "end_date": "2026-12-20",
+    "nights": 1,
+    "group_size": 5,
+    "traveller_type": "family",
+    "origin_province": "Takeo",
+    "budget_usd_per_person_day": 62,
+    "vibes": [
+      "nightlife"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00382",
+    "created_at": "2026-12-09T21:08:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-19",
+    "end_date": "2026-12-20",
+    "nights": 1,
+    "group_size": 4,
+    "traveller_type": "student",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 44,
+    "vibes": [
+      "nature",
+      "chill",
+      "food"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00383",
+    "created_at": "2026-11-30T22:34:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-19",
+    "end_date": "2026-12-20",
+    "nights": 1,
+    "group_size": 2,
+    "traveller_type": "student",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 30,
+    "vibes": [
+      "adventure",
+      "culture"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00384",
+    "created_at": "2026-12-06T18:52:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-19",
+    "end_date": "2026-12-20",
+    "nights": 1,
+    "group_size": 3,
+    "traveller_type": "student",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 44,
+    "vibes": [
+      "culture"
+    ],
+    "pass_purchased": true,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00385",
+    "created_at": "2026-12-11T14:27:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-19",
+    "end_date": "2026-12-20",
+    "nights": 1,
+    "group_size": 4,
+    "traveller_type": "student",
+    "origin_province": "Kampong Speu",
+    "budget_usd_per_person_day": 36,
+    "vibes": [
+      "nature"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00386",
+    "created_at": "2026-12-17T15:31:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-19",
+    "end_date": "2026-12-20",
+    "nights": 1,
+    "group_size": 2,
+    "traveller_type": "student",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 43,
+    "vibes": [
+      "nightlife"
+    ],
+    "pass_purchased": true,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00387",
+    "created_at": "2026-12-08T13:50:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-19",
+    "end_date": "2026-12-20",
+    "nights": 1,
+    "group_size": 4,
+    "traveller_type": "student",
+    "origin_province": "Siem Reap",
+    "budget_usd_per_person_day": 29,
+    "vibes": [
+      "nature",
+      "adventure"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00388",
+    "created_at": "2026-12-17T19:47:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-19",
+    "end_date": "2026-12-20",
+    "nights": 1,
+    "group_size": 4,
+    "traveller_type": "student",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 40,
+    "vibes": [
+      "nightlife"
+    ],
+    "pass_purchased": true,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00390",
+    "created_at": "2026-12-02T20:37:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-19",
+    "end_date": "2026-12-20",
+    "nights": 1,
+    "group_size": 2,
+    "traveller_type": "student",
+    "origin_province": "Siem Reap",
+    "budget_usd_per_person_day": 28,
+    "vibes": [
+      "food"
+    ],
+    "pass_purchased": true,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00207",
+    "created_at": "2026-12-16T16:54:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-21",
+    "end_date": "2026-12-22",
+    "nights": 1,
+    "group_size": 1,
+    "traveller_type": "young_professional",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 68,
+    "vibes": [
+      "food",
+      "nature",
+      "adventure"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": false
+  },
+  {
+    "trip_id": "TRIP-00041",
+    "created_at": "2026-12-04T11:55:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-22",
+    "end_date": "2026-12-24",
+    "nights": 2,
+    "group_size": 4,
+    "traveller_type": "student",
+    "origin_province": "Preah Sihanouk",
+    "budget_usd_per_person_day": 33,
+    "vibes": [
+      "adventure"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00035",
+    "created_at": "2026-12-05T21:38:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-23",
+    "end_date": "2026-12-24",
+    "nights": 1,
+    "group_size": 1,
+    "traveller_type": "young_professional",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 63,
+    "vibes": [
+      "nature",
+      "culture",
+      "chill"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00045",
+    "created_at": "2026-12-18T19:13:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-23",
+    "end_date": "2026-12-24",
+    "nights": 1,
+    "group_size": 5,
+    "traveller_type": "student",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 36,
+    "vibes": [
+      "nightlife",
+      "chill",
+      "adventure"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00139",
+    "created_at": "2026-12-12T08:53:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-23",
+    "end_date": "2026-12-24",
+    "nights": 1,
+    "group_size": 1,
+    "traveller_type": "young_professional",
+    "origin_province": "Takeo",
+    "budget_usd_per_person_day": 51,
+    "vibes": [
+      "food"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00182",
+    "created_at": "2026-12-17T20:15:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-23",
+    "end_date": "2026-12-24",
+    "nights": 1,
+    "group_size": 4,
+    "traveller_type": "young_professional",
+    "origin_province": "Kandal",
+    "budget_usd_per_person_day": 66,
+    "vibes": [
+      "nightlife",
+      "adventure"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00054",
+    "created_at": "2026-12-10T22:42:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-24",
+    "end_date": "2026-12-26",
+    "nights": 2,
+    "group_size": 3,
+    "traveller_type": "young_professional",
+    "origin_province": "Takeo",
+    "budget_usd_per_person_day": 48,
+    "vibes": [
+      "adventure"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00211",
+    "created_at": "2026-12-06T10:29:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-24",
+    "end_date": "2026-12-26",
+    "nights": 2,
+    "group_size": 3,
+    "traveller_type": "student",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 43,
+    "vibes": [
+      "chill",
+      "nature"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00274",
+    "created_at": "2026-12-07T14:32:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-24",
+    "end_date": "2026-12-25",
+    "nights": 1,
+    "group_size": 2,
+    "traveller_type": "couple",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 67,
+    "vibes": [
+      "food"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00023",
+    "created_at": "2026-12-12T10:18:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-25",
+    "end_date": "2026-12-28",
+    "nights": 3,
+    "group_size": 2,
+    "traveller_type": "student",
+    "origin_province": "Siem Reap",
+    "budget_usd_per_person_day": 30,
+    "vibes": [
+      "nature",
+      "nightlife"
+    ],
+    "pass_purchased": true,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00053",
+    "created_at": "2026-12-12T21:57:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-25",
+    "end_date": "2026-12-27",
+    "nights": 2,
+    "group_size": 4,
+    "traveller_type": "student",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 41,
+    "vibes": [
+      "adventure",
+      "culture"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00065",
+    "created_at": "2026-12-06T15:43:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-25",
+    "end_date": "2026-12-26",
+    "nights": 1,
+    "group_size": 5,
+    "traveller_type": "student",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 32,
+    "vibes": [
+      "chill",
+      "culture",
+      "adventure"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00070",
+    "created_at": "2026-12-13T10:07:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-25",
+    "end_date": "2026-12-26",
+    "nights": 1,
+    "group_size": 5,
+    "traveller_type": "family",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 49,
+    "vibes": [
+      "adventure"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00077",
+    "created_at": "2026-12-21T11:35:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-25",
+    "end_date": "2026-12-27",
+    "nights": 2,
+    "group_size": 2,
+    "traveller_type": "young_professional",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 65,
+    "vibes": [
+      "nightlife",
+      "adventure",
+      "culture"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00107",
+    "created_at": "2026-12-19T08:52:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-25",
+    "end_date": "2026-12-26",
+    "nights": 1,
+    "group_size": 3,
+    "traveller_type": "foreign_tourist",
+    "origin_province": "Overseas",
+    "budget_usd_per_person_day": 81,
+    "vibes": [
+      "chill"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00134",
+    "created_at": "2026-12-13T20:27:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-25",
+    "end_date": "2026-12-26",
+    "nights": 1,
+    "group_size": 5,
+    "traveller_type": "family",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 56,
+    "vibes": [
+      "food"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00137",
+    "created_at": "2026-12-16T08:02:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-25",
+    "end_date": "2026-12-28",
+    "nights": 3,
+    "group_size": 2,
+    "traveller_type": "couple",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 62,
+    "vibes": [
+      "adventure",
+      "nature",
+      "nightlife"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00158",
+    "created_at": "2026-12-12T14:44:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-25",
+    "end_date": "2026-12-26",
+    "nights": 1,
+    "group_size": 2,
+    "traveller_type": "couple",
+    "origin_province": "Takeo",
+    "budget_usd_per_person_day": 66,
+    "vibes": [
+      "culture",
+      "nightlife",
+      "nature"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00203",
+    "created_at": "2026-12-10T08:49:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-25",
+    "end_date": "2026-12-26",
+    "nights": 1,
+    "group_size": 5,
+    "traveller_type": "family",
+    "origin_province": "Takeo",
+    "budget_usd_per_person_day": 65,
+    "vibes": [
+      "nightlife",
+      "adventure",
+      "culture"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00205",
+    "created_at": "2026-12-15T14:28:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-25",
+    "end_date": "2026-12-27",
+    "nights": 2,
+    "group_size": 3,
+    "traveller_type": "young_professional",
+    "origin_province": "Takeo",
+    "budget_usd_per_person_day": 66,
+    "vibes": [
+      "nature"
+    ],
+    "pass_purchased": true,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00214",
+    "created_at": "2026-12-07T10:52:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-25",
+    "end_date": "2026-12-26",
+    "nights": 1,
+    "group_size": 4,
+    "traveller_type": "student",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 37,
+    "vibes": [
+      "food",
+      "chill"
+    ],
+    "pass_purchased": true,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00216",
+    "created_at": "2026-12-15T21:26:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-25",
+    "end_date": "2026-12-26",
+    "nights": 1,
+    "group_size": 6,
+    "traveller_type": "student",
+    "origin_province": "Kampong Speu",
+    "budget_usd_per_person_day": 35,
+    "vibes": [
+      "culture",
+      "food",
+      "chill"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00218",
+    "created_at": "2026-12-17T16:00:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-25",
+    "end_date": "2026-12-27",
+    "nights": 2,
+    "group_size": 4,
+    "traveller_type": "student",
+    "origin_province": "Siem Reap",
+    "budget_usd_per_person_day": 45,
+    "vibes": [
+      "nightlife",
+      "adventure"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00228",
+    "created_at": "2026-12-07T21:34:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-25",
+    "end_date": "2026-12-26",
+    "nights": 1,
+    "group_size": 1,
+    "traveller_type": "young_professional",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 67,
+    "vibes": [
+      "nature"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00238",
+    "created_at": "2026-12-15T21:28:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-25",
+    "end_date": "2026-12-26",
+    "nights": 1,
+    "group_size": 1,
+    "traveller_type": "young_professional",
+    "origin_province": "Siem Reap",
+    "budget_usd_per_person_day": 67,
+    "vibes": [
+      "nightlife"
+    ],
+    "pass_purchased": true,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00266",
+    "created_at": "2026-12-14T19:04:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-25",
+    "end_date": "2026-12-27",
+    "nights": 2,
+    "group_size": 4,
+    "traveller_type": "student",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 28,
+    "vibes": [
+      "chill",
+      "nightlife"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00280",
+    "created_at": "2026-12-06T13:08:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-25",
+    "end_date": "2026-12-26",
+    "nights": 1,
+    "group_size": 3,
+    "traveller_type": "student",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 30,
+    "vibes": [
+      "food"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00287",
+    "created_at": "2026-12-07T10:01:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-25",
+    "end_date": "2026-12-26",
+    "nights": 1,
+    "group_size": 4,
+    "traveller_type": "family",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 64,
+    "vibes": [
+      "adventure",
+      "culture",
+      "food"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": false
+  },
+  {
+    "trip_id": "TRIP-00008",
+    "created_at": "2026-12-15T15:11:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-26",
+    "end_date": "2026-12-28",
+    "nights": 2,
+    "group_size": 5,
+    "traveller_type": "family",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 64,
+    "vibes": [
+      "nature",
+      "adventure"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00012",
+    "created_at": "2026-12-23T09:41:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-26",
+    "end_date": "2026-12-27",
+    "nights": 1,
+    "group_size": 4,
+    "traveller_type": "student",
+    "origin_province": "Siem Reap",
+    "budget_usd_per_person_day": 34,
+    "vibes": [
+      "adventure"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00026",
+    "created_at": "2026-12-06T15:51:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-26",
+    "end_date": "2026-12-27",
+    "nights": 1,
+    "group_size": 2,
+    "traveller_type": "young_professional",
+    "origin_province": "Siem Reap",
+    "budget_usd_per_person_day": 52,
+    "vibes": [
+      "food",
+      "chill",
+      "culture"
+    ],
+    "pass_purchased": true,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00034",
+    "created_at": "2026-12-07T12:18:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-26",
+    "end_date": "2026-12-29",
+    "nights": 3,
+    "group_size": 2,
+    "traveller_type": "couple",
+    "origin_province": "Battambang",
+    "budget_usd_per_person_day": 67,
+    "vibes": [
+      "nature",
+      "nightlife",
+      "chill"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00096",
+    "created_at": "2026-12-11T17:23:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-26",
+    "end_date": "2026-12-28",
+    "nights": 2,
+    "group_size": 4,
+    "traveller_type": "family",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 63,
+    "vibes": [
+      "adventure",
+      "culture"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00099",
+    "created_at": "2026-12-14T13:24:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-26",
+    "end_date": "2026-12-27",
+    "nights": 1,
+    "group_size": 6,
+    "traveller_type": "student",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 39,
+    "vibes": [
+      "food"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00123",
+    "created_at": "2026-12-09T19:44:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-26",
+    "end_date": "2026-12-28",
+    "nights": 2,
+    "group_size": 4,
+    "traveller_type": "student",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 28,
+    "vibes": [
+      "food",
+      "chill",
+      "nature"
+    ],
+    "pass_purchased": true,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00142",
+    "created_at": "2026-12-10T12:20:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-26",
+    "end_date": "2026-12-27",
+    "nights": 1,
+    "group_size": 3,
+    "traveller_type": "foreign_tourist",
+    "origin_province": "Overseas",
+    "budget_usd_per_person_day": 82,
+    "vibes": [
+      "culture"
+    ],
+    "pass_purchased": true,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00149",
+    "created_at": "2026-12-05T12:02:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-26",
+    "end_date": "2026-12-28",
+    "nights": 2,
+    "group_size": 3,
+    "traveller_type": "student",
+    "origin_province": "Takeo",
+    "budget_usd_per_person_day": 40,
+    "vibes": [
+      "adventure"
+    ],
+    "pass_purchased": true,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00172",
+    "created_at": "2026-12-08T21:34:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-26",
+    "end_date": "2026-12-27",
+    "nights": 1,
+    "group_size": 3,
+    "traveller_type": "young_professional",
+    "origin_province": "Preah Sihanouk",
+    "budget_usd_per_person_day": 59,
+    "vibes": [
+      "adventure",
+      "food",
+      "culture"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00190",
+    "created_at": "2026-12-08T20:49:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-26",
+    "end_date": "2026-12-27",
+    "nights": 1,
+    "group_size": 2,
+    "traveller_type": "couple",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 54,
+    "vibes": [
+      "culture",
+      "nature"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00195",
+    "created_at": "2026-12-20T12:32:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-26",
+    "end_date": "2026-12-27",
+    "nights": 1,
+    "group_size": 4,
+    "traveller_type": "student",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 38,
+    "vibes": [
+      "food",
+      "chill"
+    ],
+    "pass_purchased": true,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00197",
+    "created_at": "2026-12-24T15:32:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-26",
+    "end_date": "2026-12-27",
+    "nights": 1,
+    "group_size": 3,
+    "traveller_type": "young_professional",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 49,
+    "vibes": [
+      "culture",
+      "chill",
+      "adventure"
+    ],
+    "pass_purchased": true,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00200",
+    "created_at": "2026-12-16T13:28:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-26",
+    "end_date": "2026-12-27",
+    "nights": 1,
+    "group_size": 2,
+    "traveller_type": "student",
+    "origin_province": "Siem Reap",
+    "budget_usd_per_person_day": 35,
+    "vibes": [
+      "adventure",
+      "chill",
+      "culture"
+    ],
+    "pass_purchased": true,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00235",
+    "created_at": "2026-12-10T19:20:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-26",
+    "end_date": "2026-12-29",
+    "nights": 3,
+    "group_size": 4,
+    "traveller_type": "student",
+    "origin_province": "Preah Sihanouk",
+    "budget_usd_per_person_day": 30,
+    "vibes": [
+      "nature"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00270",
+    "created_at": "2026-12-16T20:51:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-26",
+    "end_date": "2026-12-27",
+    "nights": 1,
+    "group_size": 1,
+    "traveller_type": "young_professional",
+    "origin_province": "Takeo",
+    "budget_usd_per_person_day": 49,
+    "vibes": [
+      "nature"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00273",
+    "created_at": "2026-12-10T10:42:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-26",
+    "end_date": "2026-12-27",
+    "nights": 1,
+    "group_size": 3,
+    "traveller_type": "student",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 25,
+    "vibes": [
+      "adventure",
+      "food"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00283",
+    "created_at": "2026-12-09T08:44:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-26",
+    "end_date": "2026-12-27",
+    "nights": 1,
+    "group_size": 4,
+    "traveller_type": "foreign_tourist",
+    "origin_province": "Overseas",
+    "budget_usd_per_person_day": 68,
+    "vibes": [
+      "nature",
+      "nightlife",
+      "chill"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00031",
+    "created_at": "2026-12-21T20:45:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-27",
+    "end_date": "2026-12-28",
+    "nights": 1,
+    "group_size": 2,
+    "traveller_type": "couple",
+    "origin_province": "Kandal",
+    "budget_usd_per_person_day": 53,
+    "vibes": [
+      "adventure"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00091",
+    "created_at": "2026-12-12T13:16:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-27",
+    "end_date": "2026-12-29",
+    "nights": 2,
+    "group_size": 3,
+    "traveller_type": "family",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 58,
+    "vibes": [
+      "nature"
+    ],
+    "pass_purchased": true,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00110",
+    "created_at": "2026-12-13T20:42:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-27",
+    "end_date": "2026-12-28",
+    "nights": 1,
+    "group_size": 5,
+    "traveller_type": "student",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 26,
+    "vibes": [
+      "nature"
+    ],
+    "pass_purchased": true,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00169",
+    "created_at": "2026-12-07T17:39:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-27",
+    "end_date": "2026-12-29",
+    "nights": 2,
+    "group_size": 3,
+    "traveller_type": "family",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 50,
+    "vibes": [
+      "nature",
+      "adventure"
+    ],
+    "pass_purchased": true,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00243",
+    "created_at": "2026-12-17T13:39:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-27",
+    "end_date": "2026-12-28",
+    "nights": 1,
+    "group_size": 2,
+    "traveller_type": "young_professional",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 59,
+    "vibes": [
+      "adventure",
+      "nightlife",
+      "culture"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00250",
+    "created_at": "2026-12-18T17:14:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-27",
+    "end_date": "2026-12-28",
+    "nights": 1,
+    "group_size": 4,
+    "traveller_type": "young_professional",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 59,
+    "vibes": [
+      "food",
+      "chill"
+    ],
+    "pass_purchased": true,
+    "opt_in_share": false
+  },
+  {
+    "trip_id": "TRIP-00018",
+    "created_at": "2026-12-25T11:57:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-28",
+    "end_date": "2026-12-29",
+    "nights": 1,
+    "group_size": 4,
+    "traveller_type": "young_professional",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 66,
+    "vibes": [
+      "adventure",
+      "culture"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00042",
+    "created_at": "2026-12-22T11:07:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-28",
+    "end_date": "2026-12-29",
+    "nights": 1,
+    "group_size": 1,
+    "traveller_type": "young_professional",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 58,
+    "vibes": [
+      "nightlife",
+      "food"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00154",
+    "created_at": "2026-12-19T17:53:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-28",
+    "end_date": "2026-12-31",
+    "nights": 3,
+    "group_size": 4,
+    "traveller_type": "student",
+    "origin_province": "Kampong Speu",
+    "budget_usd_per_person_day": 26,
+    "vibes": [
+      "nature",
+      "chill",
+      "food"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00175",
+    "created_at": "2026-12-07T15:54:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-28",
+    "end_date": "2026-12-29",
+    "nights": 1,
+    "group_size": 3,
+    "traveller_type": "family",
+    "origin_province": "Siem Reap",
+    "budget_usd_per_person_day": 52,
+    "vibes": [
+      "nature"
+    ],
+    "pass_purchased": true,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00202",
+    "created_at": "2026-12-24T07:24:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-28",
+    "end_date": "2026-12-29",
+    "nights": 1,
+    "group_size": 3,
+    "traveller_type": "young_professional",
+    "origin_province": "Preah Sihanouk",
+    "budget_usd_per_person_day": 64,
+    "vibes": [
+      "nature",
+      "culture"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00040",
+    "created_at": "2026-12-08T08:17:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-29",
+    "end_date": "2026-12-31",
+    "nights": 2,
+    "group_size": 2,
+    "traveller_type": "couple",
+    "origin_province": "Siem Reap",
+    "budget_usd_per_person_day": 49,
+    "vibes": [
+      "food"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00097",
+    "created_at": "2026-12-09T10:55:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-29",
+    "end_date": "2027-01-01",
+    "nights": 3,
+    "group_size": 5,
+    "traveller_type": "family",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 65,
+    "vibes": [
+      "adventure",
+      "food",
+      "culture"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00236",
+    "created_at": "2026-12-08T08:46:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-29",
+    "end_date": "2026-12-30",
+    "nights": 1,
+    "group_size": 1,
+    "traveller_type": "young_professional",
+    "origin_province": "Siem Reap",
+    "budget_usd_per_person_day": 67,
+    "vibes": [
+      "nature",
+      "food"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00275",
+    "created_at": "2026-12-19T11:37:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-29",
+    "end_date": "2026-12-31",
+    "nights": 2,
+    "group_size": 5,
+    "traveller_type": "family",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 62,
+    "vibes": [
+      "culture"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00141",
+    "created_at": "2026-12-15T09:28:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-30",
+    "end_date": "2027-01-01",
+    "nights": 2,
+    "group_size": 2,
+    "traveller_type": "student",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 40,
+    "vibes": [
+      "nightlife",
+      "food",
+      "nature"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00177",
+    "created_at": "2026-12-20T20:46:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-30",
+    "end_date": "2027-01-01",
+    "nights": 2,
+    "group_size": 4,
+    "traveller_type": "young_professional",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 64,
+    "vibes": [
+      "culture",
+      "adventure"
+    ],
+    "pass_purchased": true,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00179",
+    "created_at": "2026-12-22T16:14:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-30",
+    "end_date": "2026-12-31",
+    "nights": 1,
+    "group_size": 2,
+    "traveller_type": "couple",
+    "origin_province": "Kandal",
+    "budget_usd_per_person_day": 55,
+    "vibes": [
+      "nightlife",
+      "food",
+      "adventure"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00184",
+    "created_at": "2026-12-10T08:59:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-30",
+    "end_date": "2027-01-02",
+    "nights": 3,
+    "group_size": 3,
+    "traveller_type": "student",
+    "origin_province": "Preah Sihanouk",
+    "budget_usd_per_person_day": 30,
+    "vibes": [
+      "nature",
+      "chill"
+    ],
+    "pass_purchased": true,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00022",
+    "created_at": "2026-12-27T20:14:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-31",
+    "end_date": "2027-01-02",
+    "nights": 2,
+    "group_size": 2,
+    "traveller_type": "young_professional",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 57,
+    "vibes": [
+      "culture",
+      "chill",
+      "food"
+    ],
+    "pass_purchased": true,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00145",
+    "created_at": "2026-12-28T20:22:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-31",
+    "end_date": "2027-01-02",
+    "nights": 2,
+    "group_size": 4,
+    "traveller_type": "family",
+    "origin_province": "Takeo",
+    "budget_usd_per_person_day": 60,
+    "vibes": [
+      "nightlife"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00208",
+    "created_at": "2026-12-10T10:21:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-31",
+    "end_date": "2027-01-03",
+    "nights": 3,
+    "group_size": 5,
+    "traveller_type": "student",
+    "origin_province": "Battambang",
+    "budget_usd_per_person_day": 38,
+    "vibes": [
+      "nature"
+    ],
+    "pass_purchased": true,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00289",
+    "created_at": "2026-12-29T20:29:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2026-12-31",
+    "end_date": "2027-01-01",
+    "nights": 1,
+    "group_size": 3,
+    "traveller_type": "young_professional",
+    "origin_province": "Takeo",
+    "budget_usd_per_person_day": 64,
+    "vibes": [
+      "nature",
+      "adventure"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00043",
+    "created_at": "2026-12-19T16:58:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-01",
+    "end_date": "2027-01-02",
+    "nights": 1,
+    "group_size": 2,
+    "traveller_type": "couple",
+    "origin_province": "Siem Reap",
+    "budget_usd_per_person_day": 53,
+    "vibes": [
+      "nature"
+    ],
+    "pass_purchased": true,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00052",
+    "created_at": "2026-12-13T22:33:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-01",
+    "end_date": "2027-01-02",
+    "nights": 1,
+    "group_size": 6,
+    "traveller_type": "family",
+    "origin_province": "Siem Reap",
+    "budget_usd_per_person_day": 60,
+    "vibes": [
+      "nightlife"
+    ],
+    "pass_purchased": true,
+    "opt_in_share": false
+  },
+  {
+    "trip_id": "TRIP-00069",
+    "created_at": "2026-12-18T12:15:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-01",
+    "end_date": "2027-01-04",
+    "nights": 3,
+    "group_size": 6,
+    "traveller_type": "family",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 53,
+    "vibes": [
+      "nature",
+      "chill",
+      "culture"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00087",
+    "created_at": "2026-12-24T20:28:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-01",
+    "end_date": "2027-01-03",
+    "nights": 2,
+    "group_size": 1,
+    "traveller_type": "young_professional",
+    "origin_province": "Takeo",
+    "budget_usd_per_person_day": 56,
+    "vibes": [
+      "culture",
+      "chill"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00131",
+    "created_at": "2026-12-16T12:10:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-01",
+    "end_date": "2027-01-03",
+    "nights": 2,
+    "group_size": 5,
+    "traveller_type": "student",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 35,
+    "vibes": [
+      "nightlife"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00148",
+    "created_at": "2026-12-18T16:48:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-01",
+    "end_date": "2027-01-02",
+    "nights": 1,
+    "group_size": 4,
+    "traveller_type": "foreign_tourist",
+    "origin_province": "Overseas",
+    "budget_usd_per_person_day": 82,
+    "vibes": [
+      "nature",
+      "chill"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00187",
+    "created_at": "2026-12-22T18:05:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-01",
+    "end_date": "2027-01-03",
+    "nights": 2,
+    "group_size": 3,
+    "traveller_type": "student",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 28,
+    "vibes": [
+      "nightlife"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00212",
+    "created_at": "2026-12-15T12:35:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-01",
+    "end_date": "2027-01-02",
+    "nights": 1,
+    "group_size": 6,
+    "traveller_type": "family",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 62,
+    "vibes": [
+      "culture",
+      "food"
+    ],
+    "pass_purchased": true,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00215",
+    "created_at": "2026-12-21T18:38:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-01",
+    "end_date": "2027-01-02",
+    "nights": 1,
+    "group_size": 1,
+    "traveller_type": "young_professional",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 62,
+    "vibes": [
+      "nature",
+      "chill"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00223",
+    "created_at": "2026-12-14T17:33:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-01",
+    "end_date": "2027-01-02",
+    "nights": 1,
+    "group_size": 4,
+    "traveller_type": "young_professional",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 65,
+    "vibes": [
+      "adventure",
+      "culture"
+    ],
+    "pass_purchased": true,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00233",
+    "created_at": "2026-12-28T17:34:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-01",
+    "end_date": "2027-01-02",
+    "nights": 1,
+    "group_size": 2,
+    "traveller_type": "couple",
+    "origin_province": "Takeo",
+    "budget_usd_per_person_day": 59,
+    "vibes": [
+      "nightlife",
+      "nature",
+      "food"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00234",
+    "created_at": "2026-12-17T20:14:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-01",
+    "end_date": "2027-01-03",
+    "nights": 2,
+    "group_size": 3,
+    "traveller_type": "young_professional",
+    "origin_province": "Battambang",
+    "budget_usd_per_person_day": 62,
+    "vibes": [
+      "food",
+      "chill"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00239",
+    "created_at": "2026-12-17T22:08:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-01",
+    "end_date": "2027-01-03",
+    "nights": 2,
+    "group_size": 1,
+    "traveller_type": "young_professional",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 66,
+    "vibes": [
+      "food"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00246",
+    "created_at": "2026-12-20T10:10:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-01",
+    "end_date": "2027-01-02",
+    "nights": 1,
+    "group_size": 5,
+    "traveller_type": "student",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 43,
+    "vibes": [
+      "nightlife",
+      "food",
+      "chill"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": false
+  },
+  {
+    "trip_id": "TRIP-00249",
+    "created_at": "2026-12-19T18:08:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-01",
+    "end_date": "2027-01-02",
+    "nights": 1,
+    "group_size": 1,
+    "traveller_type": "young_professional",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 60,
+    "vibes": [
+      "nature",
+      "nightlife"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00257",
+    "created_at": "2026-12-12T14:58:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-01",
+    "end_date": "2027-01-02",
+    "nights": 1,
+    "group_size": 3,
+    "traveller_type": "student",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 27,
+    "vibes": [
+      "adventure"
+    ],
+    "pass_purchased": true,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00260",
+    "created_at": "2026-12-15T16:53:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-01",
+    "end_date": "2027-01-03",
+    "nights": 2,
+    "group_size": 3,
+    "traveller_type": "young_professional",
+    "origin_province": "Siem Reap",
+    "budget_usd_per_person_day": 60,
+    "vibes": [
+      "culture",
+      "food",
+      "nightlife"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00261",
+    "created_at": "2026-12-27T19:37:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-01",
+    "end_date": "2027-01-03",
+    "nights": 2,
+    "group_size": 3,
+    "traveller_type": "young_professional",
+    "origin_province": "Preah Sihanouk",
+    "budget_usd_per_person_day": 62,
+    "vibes": [
+      "nightlife",
+      "food"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": false
+  },
+  {
+    "trip_id": "TRIP-00001",
+    "created_at": "2026-12-31T07:01:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-02",
+    "end_date": "2027-01-03",
+    "nights": 1,
+    "group_size": 4,
+    "traveller_type": "student",
+    "origin_province": "Takeo",
+    "budget_usd_per_person_day": 39,
+    "vibes": [
+      "food",
+      "culture"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": false
+  },
+  {
+    "trip_id": "TRIP-00039",
+    "created_at": "2026-12-31T11:31:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-02",
+    "end_date": "2027-01-03",
+    "nights": 1,
+    "group_size": 4,
+    "traveller_type": "student",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 36,
+    "vibes": [
+      "adventure",
+      "nature",
+      "chill"
+    ],
+    "pass_purchased": true,
+    "opt_in_share": false
+  },
+  {
+    "trip_id": "TRIP-00044",
+    "created_at": "2026-12-19T17:18:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-02",
+    "end_date": "2027-01-04",
+    "nights": 2,
+    "group_size": 3,
+    "traveller_type": "student",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 29,
+    "vibes": [
+      "nightlife"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00063",
+    "created_at": "2026-12-24T10:45:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-02",
+    "end_date": "2027-01-03",
+    "nights": 1,
+    "group_size": 4,
+    "traveller_type": "student",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 25,
+    "vibes": [
+      "nature",
+      "chill",
+      "culture"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00068",
+    "created_at": "2026-12-23T13:02:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-02",
+    "end_date": "2027-01-04",
+    "nights": 2,
+    "group_size": 2,
+    "traveller_type": "couple",
+    "origin_province": "Siem Reap",
+    "budget_usd_per_person_day": 55,
+    "vibes": [
+      "nature"
+    ],
+    "pass_purchased": true,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00081",
+    "created_at": "2026-12-25T18:39:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-02",
+    "end_date": "2027-01-03",
+    "nights": 1,
+    "group_size": 4,
+    "traveller_type": "student",
+    "origin_province": "Kandal",
+    "budget_usd_per_person_day": 44,
+    "vibes": [
+      "food",
+      "nature",
+      "culture"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00083",
+    "created_at": "2026-12-31T08:20:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-02",
+    "end_date": "2027-01-03",
+    "nights": 1,
+    "group_size": 3,
+    "traveller_type": "young_professional",
+    "origin_province": "Kandal",
+    "budget_usd_per_person_day": 60,
+    "vibes": [
+      "culture",
+      "nature"
+    ],
+    "pass_purchased": true,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00094",
+    "created_at": "2026-12-23T14:01:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-02",
+    "end_date": "2027-01-04",
+    "nights": 2,
+    "group_size": 2,
+    "traveller_type": "student",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 31,
+    "vibes": [
+      "adventure"
+    ],
+    "pass_purchased": true,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00098",
+    "created_at": "2026-12-26T15:25:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-02",
+    "end_date": "2027-01-05",
+    "nights": 3,
+    "group_size": 2,
+    "traveller_type": "student",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 33,
+    "vibes": [
+      "nature"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00102",
+    "created_at": "2026-12-23T16:51:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-02",
+    "end_date": "2027-01-03",
+    "nights": 1,
+    "group_size": 1,
+    "traveller_type": "young_professional",
+    "origin_province": "Battambang",
+    "budget_usd_per_person_day": 59,
+    "vibes": [
+      "chill",
+      "nature",
+      "culture"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00132",
+    "created_at": "2026-12-27T19:08:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-02",
+    "end_date": "2027-01-03",
+    "nights": 1,
+    "group_size": 2,
+    "traveller_type": "foreign_tourist",
+    "origin_province": "Overseas",
+    "budget_usd_per_person_day": 81,
+    "vibes": [
+      "culture"
+    ],
+    "pass_purchased": true,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00147",
+    "created_at": "2026-12-15T21:59:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-02",
+    "end_date": "2027-01-04",
+    "nights": 2,
+    "group_size": 1,
+    "traveller_type": "young_professional",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 62,
+    "vibes": [
+      "culture"
+    ],
+    "pass_purchased": true,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00153",
+    "created_at": "2026-12-12T11:59:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-02",
+    "end_date": "2027-01-03",
+    "nights": 1,
+    "group_size": 4,
+    "traveller_type": "foreign_tourist",
+    "origin_province": "Overseas",
+    "budget_usd_per_person_day": 72,
+    "vibes": [
+      "culture"
+    ],
+    "pass_purchased": true,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00167",
+    "created_at": "2026-12-17T13:40:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-02",
+    "end_date": "2027-01-04",
+    "nights": 2,
+    "group_size": 1,
+    "traveller_type": "young_professional",
+    "origin_province": "Siem Reap",
+    "budget_usd_per_person_day": 62,
+    "vibes": [
+      "culture",
+      "nightlife",
+      "adventure"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00174",
+    "created_at": "2026-12-24T08:42:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-02",
+    "end_date": "2027-01-03",
+    "nights": 1,
+    "group_size": 4,
+    "traveller_type": "student",
+    "origin_province": "Battambang",
+    "budget_usd_per_person_day": 40,
+    "vibes": [
+      "nature"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00224",
+    "created_at": "2026-12-30T19:29:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-02",
+    "end_date": "2027-01-04",
+    "nights": 2,
+    "group_size": 5,
+    "traveller_type": "student",
+    "origin_province": "Takeo",
+    "budget_usd_per_person_day": 25,
+    "vibes": [
+      "food"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00244",
+    "created_at": "2026-12-27T17:07:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-02",
+    "end_date": "2027-01-04",
+    "nights": 2,
+    "group_size": 6,
+    "traveller_type": "student",
+    "origin_province": "Battambang",
+    "budget_usd_per_person_day": 45,
+    "vibes": [
+      "nature",
+      "chill",
+      "food"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00253",
+    "created_at": "2026-12-19T13:27:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-02",
+    "end_date": "2027-01-04",
+    "nights": 2,
+    "group_size": 3,
+    "traveller_type": "student",
+    "origin_province": "Preah Sihanouk",
+    "budget_usd_per_person_day": 36,
+    "vibes": [
+      "food",
+      "chill",
+      "adventure"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00256",
+    "created_at": "2026-12-13T10:56:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-02",
+    "end_date": "2027-01-04",
+    "nights": 2,
+    "group_size": 3,
+    "traveller_type": "foreign_tourist",
+    "origin_province": "Overseas",
+    "budget_usd_per_person_day": 76,
+    "vibes": [
+      "adventure",
+      "food",
+      "chill"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00269",
+    "created_at": "2026-12-26T12:58:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-02",
+    "end_date": "2027-01-04",
+    "nights": 2,
+    "group_size": 2,
+    "traveller_type": "foreign_tourist",
+    "origin_province": "Overseas",
+    "budget_usd_per_person_day": 72,
+    "vibes": [
+      "nightlife"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00271",
+    "created_at": "2026-12-28T10:40:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-02",
+    "end_date": "2027-01-04",
+    "nights": 2,
+    "group_size": 6,
+    "traveller_type": "student",
+    "origin_province": "Takeo",
+    "budget_usd_per_person_day": 37,
+    "vibes": [
+      "food",
+      "chill",
+      "adventure"
+    ],
+    "pass_purchased": true,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00276",
+    "created_at": "2026-12-26T11:20:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-02",
+    "end_date": "2027-01-04",
+    "nights": 2,
+    "group_size": 4,
+    "traveller_type": "student",
+    "origin_province": "Kandal",
+    "budget_usd_per_person_day": 33,
+    "vibes": [
+      "nightlife",
+      "food"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00281",
+    "created_at": "2026-12-26T13:45:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-02",
+    "end_date": "2027-01-04",
+    "nights": 2,
+    "group_size": 5,
+    "traveller_type": "family",
+    "origin_province": "Siem Reap",
+    "budget_usd_per_person_day": 49,
+    "vibes": [
+      "culture",
+      "adventure",
+      "nightlife"
+    ],
+    "pass_purchased": true,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00284",
+    "created_at": "2026-12-14T21:01:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-02",
+    "end_date": "2027-01-03",
+    "nights": 1,
+    "group_size": 2,
+    "traveller_type": "couple",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 54,
+    "vibes": [
+      "adventure",
+      "culture",
+      "nature"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00103",
+    "created_at": "2026-12-28T14:21:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-03",
+    "end_date": "2027-01-06",
+    "nights": 3,
+    "group_size": 4,
+    "traveller_type": "young_professional",
+    "origin_province": "Takeo",
+    "budget_usd_per_person_day": 52,
+    "vibes": [
+      "nightlife",
+      "nature"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00252",
+    "created_at": "2027-01-01T20:53:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-03",
+    "end_date": "2027-01-04",
+    "nights": 1,
+    "group_size": 4,
+    "traveller_type": "student",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 31,
+    "vibes": [
+      "nightlife",
+      "nature",
+      "culture"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00067",
+    "created_at": "2026-12-29T15:38:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-05",
+    "end_date": "2027-01-07",
+    "nights": 2,
+    "group_size": 3,
+    "traveller_type": "student",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 33,
+    "vibes": [
+      "adventure",
+      "culture"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": false
+  },
+  {
+    "trip_id": "TRIP-00151",
+    "created_at": "2026-12-15T09:23:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-05",
+    "end_date": "2027-01-07",
+    "nights": 2,
+    "group_size": 4,
+    "traveller_type": "foreign_tourist",
+    "origin_province": "Overseas",
+    "budget_usd_per_person_day": 76,
+    "vibes": [
+      "chill"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00032",
+    "created_at": "2026-12-20T22:18:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-06",
+    "end_date": "2027-01-08",
+    "nights": 2,
+    "group_size": 1,
+    "traveller_type": "young_professional",
+    "origin_province": "Preah Sihanouk",
+    "budget_usd_per_person_day": 54,
+    "vibes": [
+      "culture"
+    ],
+    "pass_purchased": true,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00101",
+    "created_at": "2026-12-24T07:10:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-06",
+    "end_date": "2027-01-08",
+    "nights": 2,
+    "group_size": 3,
+    "traveller_type": "young_professional",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 53,
+    "vibes": [
+      "nightlife"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00173",
+    "created_at": "2026-12-25T07:43:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-06",
+    "end_date": "2027-01-07",
+    "nights": 1,
+    "group_size": 3,
+    "traveller_type": "young_professional",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 56,
+    "vibes": [
+      "nature",
+      "chill",
+      "food"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00025",
+    "created_at": "2027-01-01T14:23:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-07",
+    "end_date": "2027-01-08",
+    "nights": 1,
+    "group_size": 4,
+    "traveller_type": "family",
+    "origin_province": "Kampong Speu",
+    "budget_usd_per_person_day": 60,
+    "vibes": [
+      "culture",
+      "food",
+      "nature"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00272",
+    "created_at": "2026-12-23T21:34:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-07",
+    "end_date": "2027-01-08",
+    "nights": 1,
+    "group_size": 2,
+    "traveller_type": "couple",
+    "origin_province": "Siem Reap",
+    "budget_usd_per_person_day": 49,
+    "vibes": [
+      "food",
+      "nature",
+      "chill"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00020",
+    "created_at": "2027-01-01T18:09:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-08",
+    "end_date": "2027-01-09",
+    "nights": 1,
+    "group_size": 3,
+    "traveller_type": "family",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 62,
+    "vibes": [
+      "culture",
+      "food",
+      "chill"
+    ],
+    "pass_purchased": true,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00071",
+    "created_at": "2026-12-21T11:14:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-08",
+    "end_date": "2027-01-09",
+    "nights": 1,
+    "group_size": 5,
+    "traveller_type": "family",
+    "origin_province": "Preah Sihanouk",
+    "budget_usd_per_person_day": 50,
+    "vibes": [
+      "culture",
+      "nature",
+      "food"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00075",
+    "created_at": "2026-12-30T13:26:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-08",
+    "end_date": "2027-01-10",
+    "nights": 2,
+    "group_size": 1,
+    "traveller_type": "foreign_tourist",
+    "origin_province": "Overseas",
+    "budget_usd_per_person_day": 73,
+    "vibes": [
+      "food",
+      "nightlife"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00118",
+    "created_at": "2026-12-31T17:58:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-08",
+    "end_date": "2027-01-09",
+    "nights": 1,
+    "group_size": 2,
+    "traveller_type": "couple",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 51,
+    "vibes": [
+      "nature",
+      "nightlife",
+      "culture"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00127",
+    "created_at": "2026-12-23T20:08:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-08",
+    "end_date": "2027-01-10",
+    "nights": 2,
+    "group_size": 3,
+    "traveller_type": "foreign_tourist",
+    "origin_province": "Overseas",
+    "budget_usd_per_person_day": 84,
+    "vibes": [
+      "nature",
+      "nightlife"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00251",
+    "created_at": "2026-12-30T22:34:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-08",
+    "end_date": "2027-01-09",
+    "nights": 1,
+    "group_size": 6,
+    "traveller_type": "family",
+    "origin_province": "Kampong Speu",
+    "budget_usd_per_person_day": 52,
+    "vibes": [
+      "food"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00011",
+    "created_at": "2026-12-28T20:39:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-09",
+    "end_date": "2027-01-12",
+    "nights": 3,
+    "group_size": 6,
+    "traveller_type": "student",
+    "origin_province": "Takeo",
+    "budget_usd_per_person_day": 34,
+    "vibes": [
+      "nature"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00061",
+    "created_at": "2026-12-19T18:44:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-09",
+    "end_date": "2027-01-11",
+    "nights": 2,
+    "group_size": 5,
+    "traveller_type": "family",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 49,
+    "vibes": [
+      "culture",
+      "chill",
+      "nightlife"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00117",
+    "created_at": "2026-12-21T12:50:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-09",
+    "end_date": "2027-01-11",
+    "nights": 2,
+    "group_size": 4,
+    "traveller_type": "student",
+    "origin_province": "Takeo",
+    "budget_usd_per_person_day": 43,
+    "vibes": [
+      "nature",
+      "nightlife"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00196",
+    "created_at": "2027-01-01T08:44:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-09",
+    "end_date": "2027-01-10",
+    "nights": 1,
+    "group_size": 2,
+    "traveller_type": "student",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 32,
+    "vibes": [
+      "nature",
+      "chill",
+      "food"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00076",
+    "created_at": "2026-12-20T16:06:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-10",
+    "end_date": "2027-01-13",
+    "nights": 3,
+    "group_size": 1,
+    "traveller_type": "foreign_tourist",
+    "origin_province": "Overseas",
+    "budget_usd_per_person_day": 70,
+    "vibes": [
+      "culture",
+      "nightlife"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00150",
+    "created_at": "2026-12-21T21:26:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-10",
+    "end_date": "2027-01-12",
+    "nights": 2,
+    "group_size": 4,
+    "traveller_type": "student",
+    "origin_province": "Siem Reap",
+    "budget_usd_per_person_day": 27,
+    "vibes": [
+      "chill",
+      "food"
+    ],
+    "pass_purchased": true,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00189",
+    "created_at": "2027-01-06T07:41:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-10",
+    "end_date": "2027-01-12",
+    "nights": 2,
+    "group_size": 6,
+    "traveller_type": "family",
+    "origin_province": "Siem Reap",
+    "budget_usd_per_person_day": 53,
+    "vibes": [
+      "nightlife",
+      "nature",
+      "chill"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00254",
+    "created_at": "2027-01-01T11:37:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-10",
+    "end_date": "2027-01-11",
+    "nights": 1,
+    "group_size": 3,
+    "traveller_type": "young_professional",
+    "origin_province": "Preah Sihanouk",
+    "budget_usd_per_person_day": 62,
+    "vibes": [
+      "nightlife",
+      "food"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": false
+  },
+  {
+    "trip_id": "TRIP-00126",
+    "created_at": "2026-12-24T20:45:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-11",
+    "end_date": "2027-01-12",
+    "nights": 1,
+    "group_size": 2,
+    "traveller_type": "student",
+    "origin_province": "Battambang",
+    "budget_usd_per_person_day": 27,
+    "vibes": [
+      "nature"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00199",
+    "created_at": "2027-01-02T13:24:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-12",
+    "end_date": "2027-01-14",
+    "nights": 2,
+    "group_size": 2,
+    "traveller_type": "young_professional",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 61,
+    "vibes": [
+      "food",
+      "adventure"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00036",
+    "created_at": "2026-12-26T07:56:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-13",
+    "end_date": "2027-01-14",
+    "nights": 1,
+    "group_size": 5,
+    "traveller_type": "student",
+    "origin_province": "Preah Sihanouk",
+    "budget_usd_per_person_day": 34,
+    "vibes": [
+      "chill",
+      "adventure"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00037",
+    "created_at": "2027-01-04T12:19:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-13",
+    "end_date": "2027-01-14",
+    "nights": 1,
+    "group_size": 2,
+    "traveller_type": "student",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 38,
+    "vibes": [
+      "adventure",
+      "culture"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00088",
+    "created_at": "2026-12-24T18:34:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-13",
+    "end_date": "2027-01-15",
+    "nights": 2,
+    "group_size": 3,
+    "traveller_type": "student",
+    "origin_province": "Preah Sihanouk",
+    "budget_usd_per_person_day": 32,
+    "vibes": [
+      "nature"
+    ],
+    "pass_purchased": true,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00100",
+    "created_at": "2026-12-29T07:58:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-13",
+    "end_date": "2027-01-15",
+    "nights": 2,
+    "group_size": 3,
+    "traveller_type": "young_professional",
+    "origin_province": "Battambang",
+    "budget_usd_per_person_day": 56,
+    "vibes": [
+      "culture",
+      "nature"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00104",
+    "created_at": "2027-01-01T11:42:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-13",
+    "end_date": "2027-01-14",
+    "nights": 1,
+    "group_size": 4,
+    "traveller_type": "student",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 34,
+    "vibes": [
+      "culture"
+    ],
+    "pass_purchased": true,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00157",
+    "created_at": "2027-01-01T11:51:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-13",
+    "end_date": "2027-01-15",
+    "nights": 2,
+    "group_size": 4,
+    "traveller_type": "student",
+    "origin_province": "Kampong Speu",
+    "budget_usd_per_person_day": 29,
+    "vibes": [
+      "nature",
+      "culture"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00021",
+    "created_at": "2026-12-27T08:30:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-14",
+    "end_date": "2027-01-17",
+    "nights": 3,
+    "group_size": 1,
+    "traveller_type": "foreign_tourist",
+    "origin_province": "Overseas",
+    "budget_usd_per_person_day": 78,
+    "vibes": [
+      "nature"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00046",
+    "created_at": "2026-12-27T09:30:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-14",
+    "end_date": "2027-01-16",
+    "nights": 2,
+    "group_size": 2,
+    "traveller_type": "student",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 26,
+    "vibes": [
+      "food",
+      "chill",
+      "adventure"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00116",
+    "created_at": "2027-01-03T21:25:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-14",
+    "end_date": "2027-01-15",
+    "nights": 1,
+    "group_size": 4,
+    "traveller_type": "student",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 41,
+    "vibes": [
+      "nature"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00245",
+    "created_at": "2027-01-10T22:57:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-14",
+    "end_date": "2027-01-15",
+    "nights": 1,
+    "group_size": 2,
+    "traveller_type": "young_professional",
+    "origin_province": "Kandal",
+    "budget_usd_per_person_day": 65,
+    "vibes": [
+      "nature",
+      "culture",
+      "chill"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00002",
+    "created_at": "2027-01-08T19:23:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-15",
+    "end_date": "2027-01-18",
+    "nights": 3,
+    "group_size": 2,
+    "traveller_type": "student",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 32,
+    "vibes": [
+      "nightlife",
+      "chill",
+      "food"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": false
+  },
+  {
+    "trip_id": "TRIP-00038",
+    "created_at": "2026-12-27T08:27:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-15",
+    "end_date": "2027-01-16",
+    "nights": 1,
+    "group_size": 3,
+    "traveller_type": "student",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 36,
+    "vibes": [
+      "culture",
+      "food",
+      "chill"
+    ],
+    "pass_purchased": true,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00051",
+    "created_at": "2026-12-26T19:13:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-15",
+    "end_date": "2027-01-17",
+    "nights": 2,
+    "group_size": 1,
+    "traveller_type": "foreign_tourist",
+    "origin_province": "Overseas",
+    "budget_usd_per_person_day": 85,
+    "vibes": [
+      "adventure"
+    ],
+    "pass_purchased": true,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00080",
+    "created_at": "2027-01-06T07:41:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-15",
+    "end_date": "2027-01-16",
+    "nights": 1,
+    "group_size": 5,
+    "traveller_type": "family",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 65,
+    "vibes": [
+      "food"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00089",
+    "created_at": "2027-01-13T18:24:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-15",
+    "end_date": "2027-01-16",
+    "nights": 1,
+    "group_size": 4,
+    "traveller_type": "student",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 34,
+    "vibes": [
+      "nature"
+    ],
+    "pass_purchased": true,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00090",
+    "created_at": "2026-12-27T18:04:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-15",
+    "end_date": "2027-01-16",
+    "nights": 1,
+    "group_size": 2,
+    "traveller_type": "couple",
+    "origin_province": "Siem Reap",
+    "budget_usd_per_person_day": 51,
+    "vibes": [
+      "nature",
+      "nightlife",
+      "chill"
+    ],
+    "pass_purchased": true,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00105",
+    "created_at": "2026-12-29T20:42:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-15",
+    "end_date": "2027-01-16",
+    "nights": 1,
+    "group_size": 6,
+    "traveller_type": "family",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 55,
+    "vibes": [
+      "food",
+      "nature"
+    ],
+    "pass_purchased": true,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00165",
+    "created_at": "2026-12-29T19:51:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-15",
+    "end_date": "2027-01-17",
+    "nights": 2,
+    "group_size": 4,
+    "traveller_type": "student",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 26,
+    "vibes": [
+      "culture",
+      "nature",
+      "chill"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00188",
+    "created_at": "2026-12-26T09:56:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-15",
+    "end_date": "2027-01-17",
+    "nights": 2,
+    "group_size": 5,
+    "traveller_type": "student",
+    "origin_province": "Takeo",
+    "budget_usd_per_person_day": 35,
+    "vibes": [
+      "food",
+      "chill"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00194",
+    "created_at": "2027-01-08T14:43:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-15",
+    "end_date": "2027-01-16",
+    "nights": 1,
+    "group_size": 2,
+    "traveller_type": "young_professional",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 58,
+    "vibes": [
+      "nightlife",
+      "adventure"
+    ],
+    "pass_purchased": true,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00221",
+    "created_at": "2026-12-28T20:24:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-15",
+    "end_date": "2027-01-17",
+    "nights": 2,
+    "group_size": 4,
+    "traveller_type": "foreign_tourist",
+    "origin_province": "Overseas",
+    "budget_usd_per_person_day": 69,
+    "vibes": [
+      "food",
+      "nightlife"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00237",
+    "created_at": "2027-01-01T14:02:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-15",
+    "end_date": "2027-01-17",
+    "nights": 2,
+    "group_size": 3,
+    "traveller_type": "young_professional",
+    "origin_province": "Siem Reap",
+    "budget_usd_per_person_day": 63,
+    "vibes": [
+      "culture",
+      "chill",
+      "nightlife"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00263",
+    "created_at": "2027-01-13T22:59:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-15",
+    "end_date": "2027-01-17",
+    "nights": 2,
+    "group_size": 2,
+    "traveller_type": "couple",
+    "origin_province": "Takeo",
+    "budget_usd_per_person_day": 64,
+    "vibes": [
+      "food"
+    ],
+    "pass_purchased": true,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00286",
+    "created_at": "2026-12-31T20:58:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-15",
+    "end_date": "2027-01-17",
+    "nights": 2,
+    "group_size": 3,
+    "traveller_type": "student",
+    "origin_province": "Preah Sihanouk",
+    "budget_usd_per_person_day": 34,
+    "vibes": [
+      "culture"
+    ],
+    "pass_purchased": true,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00055",
+    "created_at": "2026-12-28T15:20:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-16",
+    "end_date": "2027-01-19",
+    "nights": 3,
+    "group_size": 2,
+    "traveller_type": "student",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 31,
+    "vibes": [
+      "nature"
+    ],
+    "pass_purchased": true,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00058",
+    "created_at": "2027-01-10T12:14:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-16",
+    "end_date": "2027-01-18",
+    "nights": 2,
+    "group_size": 2,
+    "traveller_type": "young_professional",
+    "origin_province": "Siem Reap",
+    "budget_usd_per_person_day": 59,
+    "vibes": [
+      "nature"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00093",
+    "created_at": "2027-01-12T13:25:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-16",
+    "end_date": "2027-01-18",
+    "nights": 2,
+    "group_size": 4,
+    "traveller_type": "family",
+    "origin_province": "Takeo",
+    "budget_usd_per_person_day": 58,
+    "vibes": [
+      "culture"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00120",
+    "created_at": "2026-12-28T16:16:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-16",
+    "end_date": "2027-01-17",
+    "nights": 1,
+    "group_size": 3,
+    "traveller_type": "student",
+    "origin_province": "Kampong Speu",
+    "budget_usd_per_person_day": 32,
+    "vibes": [
+      "adventure"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00135",
+    "created_at": "2026-12-31T12:29:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-16",
+    "end_date": "2027-01-18",
+    "nights": 2,
+    "group_size": 3,
+    "traveller_type": "young_professional",
+    "origin_province": "Kampong Speu",
+    "budget_usd_per_person_day": 49,
+    "vibes": [
+      "nature",
+      "chill"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00152",
+    "created_at": "2026-12-28T09:54:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-16",
+    "end_date": "2027-01-17",
+    "nights": 1,
+    "group_size": 5,
+    "traveller_type": "student",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 41,
+    "vibes": [
+      "nightlife"
+    ],
+    "pass_purchased": true,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00155",
+    "created_at": "2026-12-28T13:25:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-16",
+    "end_date": "2027-01-17",
+    "nights": 1,
+    "group_size": 6,
+    "traveller_type": "family",
+    "origin_province": "Takeo",
+    "budget_usd_per_person_day": 64,
+    "vibes": [
+      "culture",
+      "nature",
+      "nightlife"
+    ],
+    "pass_purchased": true,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00259",
+    "created_at": "2026-12-26T21:54:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-16",
+    "end_date": "2027-01-17",
+    "nights": 1,
+    "group_size": 2,
+    "traveller_type": "couple",
+    "origin_province": "Takeo",
+    "budget_usd_per_person_day": 55,
+    "vibes": [
+      "nature",
+      "chill",
+      "adventure"
+    ],
+    "pass_purchased": true,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00086",
+    "created_at": "2026-12-29T14:37:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-17",
+    "end_date": "2027-01-18",
+    "nights": 1,
+    "group_size": 3,
+    "traveller_type": "young_professional",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 54,
+    "vibes": [
+      "adventure",
+      "nature"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00279",
+    "created_at": "2026-12-29T12:23:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-17",
+    "end_date": "2027-01-19",
+    "nights": 2,
+    "group_size": 2,
+    "traveller_type": "couple",
+    "origin_province": "Takeo",
+    "budget_usd_per_person_day": 62,
+    "vibes": [
+      "culture",
+      "nature",
+      "food"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00288",
+    "created_at": "2027-01-14T12:26:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-17",
+    "end_date": "2027-01-18",
+    "nights": 1,
+    "group_size": 4,
+    "traveller_type": "student",
+    "origin_province": "Takeo",
+    "budget_usd_per_person_day": 28,
+    "vibes": [
+      "nature",
+      "adventure"
+    ],
+    "pass_purchased": true,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00030",
+    "created_at": "2027-01-12T11:09:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-18",
+    "end_date": "2027-01-21",
+    "nights": 3,
+    "group_size": 2,
+    "traveller_type": "student",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 37,
+    "vibes": [
+      "nature",
+      "chill",
+      "food"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00191",
+    "created_at": "2027-01-06T20:00:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-18",
+    "end_date": "2027-01-19",
+    "nights": 1,
+    "group_size": 3,
+    "traveller_type": "student",
+    "origin_province": "Preah Sihanouk",
+    "budget_usd_per_person_day": 28,
+    "vibes": [
+      "culture",
+      "food"
+    ],
+    "pass_purchased": true,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00247",
+    "created_at": "2027-01-08T22:28:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-18",
+    "end_date": "2027-01-19",
+    "nights": 1,
+    "group_size": 2,
+    "traveller_type": "student",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 27,
+    "vibes": [
+      "food",
+      "nightlife",
+      "adventure"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": false
+  },
+  {
+    "trip_id": "TRIP-00005",
+    "created_at": "2027-01-06T11:04:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-19",
+    "end_date": "2027-01-20",
+    "nights": 1,
+    "group_size": 5,
+    "traveller_type": "student",
+    "origin_province": "Siem Reap",
+    "budget_usd_per_person_day": 26,
+    "vibes": [
+      "adventure",
+      "chill"
+    ],
+    "pass_purchased": true,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00201",
+    "created_at": "2027-01-14T18:34:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-19",
+    "end_date": "2027-01-20",
+    "nights": 1,
+    "group_size": 6,
+    "traveller_type": "student",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 40,
+    "vibes": [
+      "nature"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00066",
+    "created_at": "2026-12-31T19:32:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-20",
+    "end_date": "2027-01-22",
+    "nights": 2,
+    "group_size": 6,
+    "traveller_type": "family",
+    "origin_province": "Takeo",
+    "budget_usd_per_person_day": 53,
+    "vibes": [
+      "culture"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00079",
+    "created_at": "2027-01-02T15:48:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-20",
+    "end_date": "2027-01-21",
+    "nights": 1,
+    "group_size": 2,
+    "traveller_type": "student",
+    "origin_province": "Takeo",
+    "budget_usd_per_person_day": 28,
+    "vibes": [
+      "nature",
+      "chill",
+      "food"
+    ],
+    "pass_purchased": true,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00014",
+    "created_at": "2027-01-17T15:23:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-22",
+    "end_date": "2027-01-23",
+    "nights": 1,
+    "group_size": 4,
+    "traveller_type": "student",
+    "origin_province": "Kampong Speu",
+    "budget_usd_per_person_day": 26,
+    "vibes": [
+      "culture"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00057",
+    "created_at": "2027-01-19T18:08:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-22",
+    "end_date": "2027-01-24",
+    "nights": 2,
+    "group_size": 2,
+    "traveller_type": "couple",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 51,
+    "vibes": [
+      "food",
+      "culture",
+      "chill"
+    ],
+    "pass_purchased": true,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00085",
+    "created_at": "2027-01-14T17:53:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-22",
+    "end_date": "2027-01-24",
+    "nights": 2,
+    "group_size": 3,
+    "traveller_type": "student",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 31,
+    "vibes": [
+      "adventure"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00113",
+    "created_at": "2027-01-11T12:36:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-22",
+    "end_date": "2027-01-23",
+    "nights": 1,
+    "group_size": 3,
+    "traveller_type": "student",
+    "origin_province": "Preah Sihanouk",
+    "budget_usd_per_person_day": 41,
+    "vibes": [
+      "nature"
+    ],
+    "pass_purchased": true,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00140",
+    "created_at": "2027-01-11T07:46:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-22",
+    "end_date": "2027-01-23",
+    "nights": 1,
+    "group_size": 4,
+    "traveller_type": "student",
+    "origin_province": "Siem Reap",
+    "budget_usd_per_person_day": 41,
+    "vibes": [
+      "chill",
+      "nature",
+      "food"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00156",
+    "created_at": "2027-01-11T13:03:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-22",
+    "end_date": "2027-01-24",
+    "nights": 2,
+    "group_size": 3,
+    "traveller_type": "young_professional",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 51,
+    "vibes": [
+      "nature",
+      "chill"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00166",
+    "created_at": "2027-01-02T08:32:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-22",
+    "end_date": "2027-01-23",
+    "nights": 1,
+    "group_size": 3,
+    "traveller_type": "young_professional",
+    "origin_province": "Siem Reap",
+    "budget_usd_per_person_day": 67,
+    "vibes": [
+      "nightlife"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00168",
+    "created_at": "2027-01-12T12:05:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-22",
+    "end_date": "2027-01-25",
+    "nights": 3,
+    "group_size": 3,
+    "traveller_type": "family",
+    "origin_province": "Takeo",
+    "budget_usd_per_person_day": 50,
+    "vibes": [
+      "nightlife",
+      "nature",
+      "chill"
+    ],
+    "pass_purchased": true,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00009",
+    "created_at": "2027-01-03T15:54:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-23",
+    "end_date": "2027-01-24",
+    "nights": 1,
+    "group_size": 2,
+    "traveller_type": "student",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 28,
+    "vibes": [
+      "adventure",
+      "culture"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00017",
+    "created_at": "2027-01-16T14:04:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-23",
+    "end_date": "2027-01-24",
+    "nights": 1,
+    "group_size": 2,
+    "traveller_type": "young_professional",
+    "origin_province": "Preah Sihanouk",
+    "budget_usd_per_person_day": 58,
+    "vibes": [
+      "nature",
+      "nightlife"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00073",
+    "created_at": "2027-01-11T19:51:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-23",
+    "end_date": "2027-01-24",
+    "nights": 1,
+    "group_size": 2,
+    "traveller_type": "couple",
+    "origin_province": "Preah Sihanouk",
+    "budget_usd_per_person_day": 53,
+    "vibes": [
+      "nightlife",
+      "nature",
+      "chill"
+    ],
+    "pass_purchased": true,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00095",
+    "created_at": "2027-01-05T11:31:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-23",
+    "end_date": "2027-01-24",
+    "nights": 1,
+    "group_size": 1,
+    "traveller_type": "foreign_tourist",
+    "origin_province": "Overseas",
+    "budget_usd_per_person_day": 67,
+    "vibes": [
+      "culture",
+      "food"
+    ],
+    "pass_purchased": true,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00129",
+    "created_at": "2027-01-13T21:54:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-23",
+    "end_date": "2027-01-25",
+    "nights": 2,
+    "group_size": 4,
+    "traveller_type": "foreign_tourist",
+    "origin_province": "Overseas",
+    "budget_usd_per_person_day": 84,
+    "vibes": [
+      "adventure",
+      "culture"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00162",
+    "created_at": "2027-01-21T09:03:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-23",
+    "end_date": "2027-01-24",
+    "nights": 1,
+    "group_size": 3,
+    "traveller_type": "student",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 34,
+    "vibes": [
+      "nature"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00180",
+    "created_at": "2027-01-12T19:48:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-23",
+    "end_date": "2027-01-25",
+    "nights": 2,
+    "group_size": 2,
+    "traveller_type": "young_professional",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 49,
+    "vibes": [
+      "adventure",
+      "chill"
+    ],
+    "pass_purchased": true,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00193",
+    "created_at": "2027-01-19T11:29:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-23",
+    "end_date": "2027-01-25",
+    "nights": 2,
+    "group_size": 2,
+    "traveller_type": "couple",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 62,
+    "vibes": [
+      "culture",
+      "nature"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00242",
+    "created_at": "2027-01-04T21:17:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-23",
+    "end_date": "2027-01-24",
+    "nights": 1,
+    "group_size": 6,
+    "traveller_type": "family",
+    "origin_province": "Takeo",
+    "budget_usd_per_person_day": 51,
+    "vibes": [
+      "chill",
+      "culture"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00277",
+    "created_at": "2027-01-08T20:04:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-23",
+    "end_date": "2027-01-26",
+    "nights": 3,
+    "group_size": 2,
+    "traveller_type": "student",
+    "origin_province": "Kampong Speu",
+    "budget_usd_per_person_day": 43,
+    "vibes": [
+      "food"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00282",
+    "created_at": "2027-01-16T16:36:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-23",
+    "end_date": "2027-01-24",
+    "nights": 1,
+    "group_size": 4,
+    "traveller_type": "foreign_tourist",
+    "origin_province": "Overseas",
+    "budget_usd_per_person_day": 85,
+    "vibes": [
+      "nightlife",
+      "nature"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": false
+  },
+  {
+    "trip_id": "TRIP-00285",
+    "created_at": "2027-01-13T21:17:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-23",
+    "end_date": "2027-01-24",
+    "nights": 1,
+    "group_size": 2,
+    "traveller_type": "student",
+    "origin_province": "Kampong Speu",
+    "budget_usd_per_person_day": 28,
+    "vibes": [
+      "nature",
+      "food"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00082",
+    "created_at": "2027-01-12T10:39:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-24",
+    "end_date": "2027-01-27",
+    "nights": 3,
+    "group_size": 5,
+    "traveller_type": "family",
+    "origin_province": "Siem Reap",
+    "budget_usd_per_person_day": 61,
+    "vibes": [
+      "nightlife",
+      "nature"
+    ],
+    "pass_purchased": true,
+    "opt_in_share": false
+  },
+  {
+    "trip_id": "TRIP-00240",
+    "created_at": "2027-01-19T13:09:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-24",
+    "end_date": "2027-01-27",
+    "nights": 3,
+    "group_size": 3,
+    "traveller_type": "student",
+    "origin_province": "Siem Reap",
+    "budget_usd_per_person_day": 31,
+    "vibes": [
+      "adventure",
+      "nature"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": false
+  },
+  {
+    "trip_id": "TRIP-00003",
+    "created_at": "2027-01-12T13:35:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-25",
+    "end_date": "2027-01-26",
+    "nights": 1,
+    "group_size": 4,
+    "traveller_type": "student",
+    "origin_province": "Takeo",
+    "budget_usd_per_person_day": 28,
+    "vibes": [
+      "culture",
+      "chill"
+    ],
+    "pass_purchased": true,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00109",
+    "created_at": "2027-01-15T13:31:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-25",
+    "end_date": "2027-01-26",
+    "nights": 1,
+    "group_size": 3,
+    "traveller_type": "student",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 27,
+    "vibes": [
+      "nature",
+      "culture"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00227",
+    "created_at": "2027-01-05T22:13:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-26",
+    "end_date": "2027-01-27",
+    "nights": 1,
+    "group_size": 3,
+    "traveller_type": "student",
+    "origin_province": "Battambang",
+    "budget_usd_per_person_day": 41,
+    "vibes": [
+      "adventure",
+      "culture",
+      "food"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00229",
+    "created_at": "2027-01-23T20:43:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-26",
+    "end_date": "2027-01-28",
+    "nights": 2,
+    "group_size": 2,
+    "traveller_type": "student",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 36,
+    "vibes": [
+      "nature",
+      "chill",
+      "nightlife"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00232",
+    "created_at": "2027-01-06T22:37:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-26",
+    "end_date": "2027-01-27",
+    "nights": 1,
+    "group_size": 2,
+    "traveller_type": "young_professional",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 58,
+    "vibes": [
+      "culture",
+      "chill",
+      "nightlife"
+    ],
+    "pass_purchased": true,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00062",
+    "created_at": "2027-01-20T16:09:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-27",
+    "end_date": "2027-01-29",
+    "nights": 2,
+    "group_size": 5,
+    "traveller_type": "student",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 28,
+    "vibes": [
+      "culture"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00230",
+    "created_at": "2027-01-18T21:37:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-27",
+    "end_date": "2027-01-29",
+    "nights": 2,
+    "group_size": 4,
+    "traveller_type": "student",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 33,
+    "vibes": [
+      "culture",
+      "chill",
+      "adventure"
+    ],
+    "pass_purchased": true,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00064",
+    "created_at": "2027-01-16T14:29:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-28",
+    "end_date": "2027-01-30",
+    "nights": 2,
+    "group_size": 5,
+    "traveller_type": "student",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 42,
+    "vibes": [
+      "culture",
+      "food",
+      "nightlife"
+    ],
+    "pass_purchased": true,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00074",
+    "created_at": "2027-01-10T16:52:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-28",
+    "end_date": "2027-01-30",
+    "nights": 2,
+    "group_size": 6,
+    "traveller_type": "student",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 35,
+    "vibes": [
+      "nature"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00192",
+    "created_at": "2027-01-14T10:20:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-28",
+    "end_date": "2027-01-30",
+    "nights": 2,
+    "group_size": 2,
+    "traveller_type": "couple",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 51,
+    "vibes": [
+      "food",
+      "chill"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00248",
+    "created_at": "2027-01-23T21:29:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-28",
+    "end_date": "2027-01-29",
+    "nights": 1,
+    "group_size": 3,
+    "traveller_type": "student",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 30,
+    "vibes": [
+      "food"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00059",
+    "created_at": "2027-01-27T09:19:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-29",
+    "end_date": "2027-01-30",
+    "nights": 1,
+    "group_size": 3,
+    "traveller_type": "young_professional",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 66,
+    "vibes": [
+      "chill",
+      "culture",
+      "nightlife"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00146",
+    "created_at": "2027-01-19T13:27:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-29",
+    "end_date": "2027-01-30",
+    "nights": 1,
+    "group_size": 5,
+    "traveller_type": "student",
+    "origin_province": "Kampong Speu",
+    "budget_usd_per_person_day": 28,
+    "vibes": [
+      "adventure",
+      "culture",
+      "nature"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00170",
+    "created_at": "2027-01-19T07:39:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-29",
+    "end_date": "2027-01-30",
+    "nights": 1,
+    "group_size": 2,
+    "traveller_type": "young_professional",
+    "origin_province": "Takeo",
+    "budget_usd_per_person_day": 56,
+    "vibes": [
+      "nature",
+      "chill",
+      "culture"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00210",
+    "created_at": "2027-01-11T12:47:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-29",
+    "end_date": "2027-01-31",
+    "nights": 2,
+    "group_size": 1,
+    "traveller_type": "young_professional",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 63,
+    "vibes": [
+      "nightlife",
+      "nature",
+      "food"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00220",
+    "created_at": "2027-01-21T16:06:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-29",
+    "end_date": "2027-01-31",
+    "nights": 2,
+    "group_size": 3,
+    "traveller_type": "young_professional",
+    "origin_province": "Takeo",
+    "budget_usd_per_person_day": 51,
+    "vibes": [
+      "nature",
+      "chill"
+    ],
+    "pass_purchased": true,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00019",
+    "created_at": "2027-01-26T18:22:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-30",
+    "end_date": "2027-02-01",
+    "nights": 2,
+    "group_size": 3,
+    "traveller_type": "student",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 32,
+    "vibes": [
+      "nature"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00029",
+    "created_at": "2027-01-23T15:36:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-30",
+    "end_date": "2027-02-01",
+    "nights": 2,
+    "group_size": 3,
+    "traveller_type": "young_professional",
+    "origin_province": "Kampong Speu",
+    "budget_usd_per_person_day": 49,
+    "vibes": [
+      "nightlife",
+      "culture"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": false
+  },
+  {
+    "trip_id": "TRIP-00049",
+    "created_at": "2027-01-17T18:47:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-30",
+    "end_date": "2027-02-01",
+    "nights": 2,
+    "group_size": 3,
+    "traveller_type": "young_professional",
+    "origin_province": "Siem Reap",
+    "budget_usd_per_person_day": 57,
+    "vibes": [
+      "culture"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00121",
+    "created_at": "2027-01-20T11:20:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-30",
+    "end_date": "2027-02-01",
+    "nights": 2,
+    "group_size": 3,
+    "traveller_type": "young_professional",
+    "origin_province": "Takeo",
+    "budget_usd_per_person_day": 61,
+    "vibes": [
+      "food",
+      "chill",
+      "nightlife"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00164",
+    "created_at": "2027-01-25T07:40:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-30",
+    "end_date": "2027-01-31",
+    "nights": 1,
+    "group_size": 2,
+    "traveller_type": "student",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 40,
+    "vibes": [
+      "adventure",
+      "chill"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00185",
+    "created_at": "2027-01-19T19:04:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-30",
+    "end_date": "2027-02-01",
+    "nights": 2,
+    "group_size": 3,
+    "traveller_type": "young_professional",
+    "origin_province": "Battambang",
+    "budget_usd_per_person_day": 59,
+    "vibes": [
+      "nature",
+      "nightlife",
+      "culture"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00206",
+    "created_at": "2027-01-09T10:01:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-30",
+    "end_date": "2027-01-31",
+    "nights": 1,
+    "group_size": 4,
+    "traveller_type": "young_professional",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 57,
+    "vibes": [
+      "nature"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00226",
+    "created_at": "2027-01-26T13:15:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-30",
+    "end_date": "2027-02-01",
+    "nights": 2,
+    "group_size": 2,
+    "traveller_type": "couple",
+    "origin_province": "Phnom Penh",
+    "budget_usd_per_person_day": 54,
+    "vibes": [
+      "culture",
+      "food",
+      "adventure"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00241",
+    "created_at": "2027-01-22T18:58:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-30",
+    "end_date": "2027-01-31",
+    "nights": 1,
+    "group_size": 2,
+    "traveller_type": "young_professional",
+    "origin_province": "Siem Reap",
+    "budget_usd_per_person_day": 62,
+    "vibes": [
+      "adventure"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  },
+  {
+    "trip_id": "TRIP-00078",
+    "created_at": "2027-01-15T14:23:00+07:00",
+    "province": "KAMPOT",
+    "start_date": "2027-01-31",
+    "end_date": "2027-02-01",
+    "nights": 1,
+    "group_size": 2,
+    "traveller_type": "couple",
+    "origin_province": "Takeo",
+    "budget_usd_per_person_day": 58,
+    "vibes": [
+      "nature",
+      "chill"
+    ],
+    "pass_purchased": false,
+    "opt_in_share": true
+  }
+]
